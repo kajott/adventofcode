@@ -18,6 +18,7 @@
 |   91 bytes | ▌     | ~250 ms | █     | [Day 03](03), Part 1, Python (brute force)
 |  151 bytes | ▉     | <100 ms | ▏     | [Day 03](03), Part 2, Python (greedy algorithm)
 |  191 bytes | █     | ~300 ms | █▏    | [Day 03](03), Part 2, Python (DFS+memoization)
+|  205 bytes | █▏    | ~300 ms | █▏    | [Day 03](03), Parts 1+2, Python (DFS+memoization)
 |  168 bytes | ▉     | <100 ms | ▏     | [Day 04](04), Part 1, Python
 |  203 bytes | █▏    | ~700 ms | █▉    | [Day 04](04), Part 2, Python
 |  136 bytes | ▊     | <100 ms | ▏     | [Day 05](05), Part 1, Python
@@ -54,6 +55,7 @@
 |  247 bytes | █▎    | [Day 11](11), Part 2, Python (partial paths)
 |  240 bytes | █▎    | [Day 10](10), Part 2, Python (using SciPy)
 |  208 bytes | █▏    | [Day 11](11), Part 2, Python (tagging)
+|  205 bytes | █▏    | [Day 03](03), Parts 1+2, Python (DFS+memoization)
 |  203 bytes | █▏    | [Day 04](04), Part 2, Python
 |  198 bytes | █     | [Day 12](12), Part 1, Python
 |  191 bytes | █     | [Day 03](03), Part 2, Python (DFS+memoization)
@@ -93,6 +95,7 @@
 | ~600 ms | █▊    | [Day 10](10), Part 2, Python (using SciPy)
 | ~400 ms | █▍    | [Day 10](10), Part 1, Python
 | ~300 ms | █▏    | [Day 03](03), Part 2, Python (DFS+memoization)
+| ~300 ms | █▏    | [Day 03](03), Parts 1+2, Python (DFS+memoization)
 | ~250 ms | █     | [Day 03](03), Part 1, Python (brute force)
 | ~150 ms | ▌     | [Day 01](01), Part 2, Python
 | <100 ms | ▏     | [Day 01](01), Part 1, Python

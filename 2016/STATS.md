@@ -24,12 +24,15 @@
 |   92 bytes | ▊     | <100 ms | ▏     | [Day 06](06), Part 2, Python
 |  147 bytes | █▏    | <100 ms | ▏     | [Day 07](07), Part 1, Python
 |  208 bytes | █▋    | <100 ms | ▏     | [Day 07](07), Part 2, Python
+|  321 bytes | ██▍   | <100 ms | ▏     | [Day 08](08), Parts 1+2, Python
 |  155 bytes | █▎    | <100 ms | ▏     | [Day 09](09), Part 1, Python
 |  186 bytes | █▍    | <100 ms | ▏     | [Day 09](09), Part 2, Python
 |  320 bytes | ██▍   | <100 ms | ▏     | [Day 10](10), Part 1, Python
 |  336 bytes | ██▌   | <100 ms | ▏     | [Day 10](10), Part 2, Python
 |  640 bytes | ████▋ |   ~15 s | ████▎ | [Day 11](11), Part 1, Python (without canonicalization)
 |  701 bytes | █████ |    ~6 s | ███▌  | [Day 11](11), Part 2, Python (with canonicalization)
+|  270 bytes | ██    | ~500 ms | █▌    | [Day 12](12), Part 1, Python
+|  275 bytes | ██    |   ~20 s | ████▍ | [Day 12](12), Part 2, Python
 |  236 bytes | █▊    | <100 ms | ▏     | [Day 13](13), Part 1, Python
 |  253 bytes | █▉    | <100 ms | ▏     | [Day 13](13), Part 2, Python
 |  198 bytes | █▌    |    ~2 s | ██▋   | [Day 14](14), Part 1, Python
@@ -72,11 +75,14 @@
 |  367 bytes | ██▋   | [Day 23](23), Part 1, Python
 |  336 bytes | ██▌   | [Day 10](10), Part 2, Python
 |  326 bytes | ██▍   | [Day 16](16), Part 2, C
+|  321 bytes | ██▍   | [Day 08](08), Parts 1+2, Python
 |  320 bytes | ██▍   | [Day 10](10), Part 1, Python
 |  286 bytes | ██▏   | [Day 17](17), Part 2, Python
 |  276 bytes | ██    | [Day 19](19), Part 2, C
+|  275 bytes | ██    | [Day 12](12), Part 2, Python
 |  273 bytes | ██    | [Day 17](17), Part 1, Python
 |  271 bytes | ██    | [Day 14](14), Part 2, Python
+|  270 bytes | ██    | [Day 12](12), Part 1, Python
 |  253 bytes | █▉    | [Day 13](13), Part 2, Python
 |  236 bytes | █▊    | [Day 13](13), Part 1, Python
 |  212 bytes | █▋    | [Day 01](01), Part 2, Python
@@ -118,6 +124,7 @@
 |--------:|:------|:-------------------------
 |   ~40 s | █████ | [Day 05](05), Part 2, Python
 |   ~30 s | ████▊ | [Day 14](14), Part 2, Python
+|   ~20 s | ████▍ | [Day 12](12), Part 2, Python
 |   ~15 s | ████▎ | [Day 11](11), Part 1, Python (without canonicalization)
 |   ~10 s | ███▉  | [Day 05](05), Part 1, Python
 |   ~10 s | ███▉  | [Day 16](16), Part 2, Python
@@ -128,6 +135,7 @@
 |    ~2 s | ██▋   | [Day 14](14), Part 1, Python
 |  ~1.5 s | ██▍   | [Day 19](19), Part 1, Python
 |    ~1 s | ██    | [Day 15](15), Part 2, Python
+| ~500 ms | █▌    | [Day 12](12), Part 1, Python
 | ~200 ms | ▊     | [Day 22](22), Part 1, Python
 | ~150 ms | ▌     | [Day 16](16), Part 2, C
 | ~100 ms | ▏     | [Day 17](17), Part 1, Python
@@ -144,6 +152,7 @@
 | <100 ms | ▏     | [Day 06](06), Part 2, Python
 | <100 ms | ▏     | [Day 07](07), Part 1, Python
 | <100 ms | ▏     | [Day 07](07), Part 2, Python
+| <100 ms | ▏     | [Day 08](08), Parts 1+2, Python
 | <100 ms | ▏     | [Day 09](09), Part 1, Python
 | <100 ms | ▏     | [Day 09](09), Part 2, Python
 | <100 ms | ▏     | [Day 10](10), Part 1, Python

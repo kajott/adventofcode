@@ -22,6 +22,7 @@
 |  117 bytes | █▏    | <100 ms | ▏     | [Day 05](05), Part 2, Python
 |  226 bytes | ██▏   |  ~3.5 s | ██    | [Day 06](06), Part 1, Python
 |  229 bytes | ██▏   |    ~5 s | ██▎   | [Day 06](06), Part 2, Python
+|  419 bytes | ███▉  | <100 ms | ▏     | [Day 07](07), Parts 1+2, Python
 |   65 bytes | ▊     | <100 ms | ▏     | [Day 08](08), Part 1, Python
 |   66 bytes | ▊     | <100 ms | ▏     | [Day 08](08), Part 2, Python
 |  186 bytes | █▊    | ~100 ms | ▏     | [Day 09](09), Part 1, Python
@@ -56,6 +57,7 @@
 |  276 bytes | ██▋   | <100 ms | ▏     | [Day 23](23), Part 1, Python
 |  276 bytes | ██▋   | <100 ms | ▏     | [Day 23](23), Part 2, Python
 |  232 bytes | ██▎   |   ~15 m | █████ | [Day 24](24), Part 1, Python (brute-force)
+|  238 bytes | ██▎   | <100 ms | ▏     | [Day 24](24), Parts 1+2, Python (proper algorithm)
 |  145 bytes | █▍    |    ~3 s | ██    | [Day 25](25), Part 1, Python
 
 
@@ -65,6 +67,7 @@
 |-----------:|:------|:-------------------------
 |  547 bytes | █████ | [Day 22](22), Part 2, Python
 |  530 bytes | ████▉ | [Day 22](22), Part 1, Python
+|  419 bytes | ███▉  | [Day 07](07), Parts 1+2, Python
 |  350 bytes | ███▎  | [Day 18](18), Part 2, Python
 |  335 bytes | ███▏  | [Day 21](21), Part 1, Python
 |  334 bytes | ███▏  | [Day 21](21), Part 2, Python
@@ -82,6 +85,7 @@
 |  263 bytes | ██▌   | [Day 15](15), Part 2, Python
 |  253 bytes | ██▍   | [Day 15](15), Part 1, Python
 |  240 bytes | ██▎   | [Day 19](19), Part 2, Python (dumb DFS)
+|  238 bytes | ██▎   | [Day 24](24), Parts 1+2, Python (proper algorithm)
 |  232 bytes | ██▎   | [Day 24](24), Part 1, Python (brute-force)
 |  229 bytes | ██▏   | [Day 06](06), Part 2, Python
 |  226 bytes | ██▏   | [Day 06](06), Part 1, Python
@@ -148,6 +152,7 @@
 | <100 ms | ▏     | [Day 03](03), Part 2, Python
 | <100 ms | ▏     | [Day 05](05), Part 1, Python
 | <100 ms | ▏     | [Day 05](05), Part 2, Python
+| <100 ms | ▏     | [Day 07](07), Parts 1+2, Python
 | <100 ms | ▏     | [Day 08](08), Part 1, Python
 | <100 ms | ▏     | [Day 08](08), Part 2, Python
 | <100 ms | ▏     | [Day 12](12), Part 1, Python
@@ -163,3 +168,4 @@
 | <100 ms | ▏     | [Day 21](21), Part 2, Python
 | <100 ms | ▏     | [Day 23](23), Part 1, Python
 | <100 ms | ▏     | [Day 23](23), Part 2, Python
+| <100 ms | ▏     | [Day 24](24), Parts 1+2, Python (proper algorithm)

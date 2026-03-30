@@ -20,6 +20,11 @@ class Entry:
         self.time_s = runtime or "&mdash;"
         self.time_t = 0
         if runtime:
+            m = re.search(r'\s*\(.*?\)\s*', runtime)
+            if m:
+                self.desc += " " + m.group(0).strip()
+                runtime = runtime[:m.start()] + runtime[m.end():]
+        if runtime:
             if m := re.search(r'([~<])?\s*([0-9.]+)\s*(s|sec|secs|seconds|ms|m|min|mins|minutes|h|hr|hrs|hours)', runtime):
                 t = float(m.group(2))
                 unit = m.group(3)
@@ -112,8 +117,8 @@ if __name__ == "__main__":
             for lineno, line in enumerate(f):
                 if line.startswith('#') and (line.strip('#').strip().lower() == "solution notes"):
                     in_sol_notes = True
-                if in_sol_notes and (m := re.match(r'\s*[*-]\s*(part [12],.*?):\s*(\d+)\s+bytes(.*)', line, flags=re.I)):
-                    data.append(Entry(year, day, m.group(1), int(m.group(2)), m.group(3).strip(',').strip(), order=lineno))
+                if in_sol_notes and (m := re.match(r'\s*[*-]\s*(?P<desc>(part [12]|parts\s+1\s*\+\s*2),.*?):\s*(?P<size>\d+)\s+bytes(?P<runtime>.*)', line, flags=re.I)):
+                    data.append(Entry(year, day, m.group('desc'), int(m.group('size')), m.group('runtime').strip(',').strip(), order=lineno))
     data.sort()
 
     write_stats(data)

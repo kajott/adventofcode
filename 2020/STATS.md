@@ -53,6 +53,7 @@
 |  504 bytes | ██▉   | ~300 ms | █▎    | [Day 19](19), Part 2, Python
 |  347 bytes | ██    | <100 ms | ▏     | [Day 20](20), Part 1, Python
 |  879 bytes | █████ | ~150 ms | ▌     | [Day 20](20), Part 2, Python
+|  341 bytes | ██    | <100 ms | ▏     | [Day 21](21), Parts 1+2, Python
 |  217 bytes | █▍    | <100 ms | ▏     | [Day 22](22), Part 1, Python
 |  358 bytes | ██▏   |  ~2.5 s | ███▎  | [Day 22](22), Part 2, Python
 |  197 bytes | █▎    | <100 ms | ▏     | [Day 23](23), Part 1, Python
@@ -80,6 +81,7 @@
 |  357 bytes | ██▏   | [Day 17](17), Part 2, Python
 |  347 bytes | ██    | [Day 11](11), Part 1, Python (with 2D arrays)
 |  347 bytes | ██    | [Day 20](20), Part 1, Python
+|  341 bytes | ██    | [Day 21](21), Parts 1+2, Python
 |  328 bytes | ██    | [Day 17](17), Part 1, Python
 |  292 bytes | █▊    | [Day 14](14), Part 2, Python
 |  269 bytes | █▋    | [Day 11](11), Part 1, Python (with dictionaries)
@@ -172,6 +174,7 @@
 | <100 ms | ▏     | [Day 18](18), Part 2, Python (`eval` hack)
 | <100 ms | ▏     | [Day 19](19), Part 1, Python
 | <100 ms | ▏     | [Day 20](20), Part 1, Python
+| <100 ms | ▏     | [Day 21](21), Parts 1+2, Python
 | <100 ms | ▏     | [Day 22](22), Part 1, Python
 | <100 ms | ▏     | [Day 23](23), Part 1, Python
 | <100 ms | ▏     | [Day 24](24), Part 1, Python

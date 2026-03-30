@@ -22,6 +22,7 @@
 |  117 bytes | ▋     | <100 ms | ▏     | [2015, Day 05](2015/05), Part 2, Python
 |  226 bytes | █▏    |  ~3.5 s | █▌    | [2015, Day 06](2015/06), Part 1, Python
 |  229 bytes | █▏    |    ~5 s | █▋    | [2015, Day 06](2015/06), Part 2, Python
+|  419 bytes | █▉    | <100 ms | ▏     | [2015, Day 07](2015/07), Parts 1+2, Python
 |   65 bytes | ▍     | <100 ms | ▏     | [2015, Day 08](2015/08), Part 1, Python
 |   66 bytes | ▍     | <100 ms | ▏     | [2015, Day 08](2015/08), Part 2, Python
 |  186 bytes | ▉     | ~100 ms | ▏     | [2015, Day 09](2015/09), Part 1, Python
@@ -56,6 +57,7 @@
 |  276 bytes | █▍    | <100 ms | ▏     | [2015, Day 23](2015/23), Part 1, Python
 |  276 bytes | █▍    | <100 ms | ▏     | [2015, Day 23](2015/23), Part 2, Python
 |  232 bytes | █▏    |   ~15 m | ███▋  | [2015, Day 24](2015/24), Part 1, Python (brute-force)
+|  238 bytes | █▏    | <100 ms | ▏     | [2015, Day 24](2015/24), Parts 1+2, Python (proper algorithm)
 |  145 bytes | ▊     |    ~3 s | █▍    | [2015, Day 25](2015/25), Part 1, Python
 |  142 bytes | ▊     | <100 ms | ▏     | [2016, Day 01](2016/01), Part 1, Python
 |  212 bytes | █     | <100 ms | ▏     | [2016, Day 01](2016/01), Part 2, Python
@@ -71,12 +73,15 @@
 |   92 bytes | ▌     | <100 ms | ▏     | [2016, Day 06](2016/06), Part 2, Python
 |  147 bytes | ▊     | <100 ms | ▏     | [2016, Day 07](2016/07), Part 1, Python
 |  208 bytes | █     | <100 ms | ▏     | [2016, Day 07](2016/07), Part 2, Python
+|  321 bytes | █▌    | <100 ms | ▏     | [2016, Day 08](2016/08), Parts 1+2, Python
 |  155 bytes | ▊     | <100 ms | ▏     | [2016, Day 09](2016/09), Part 1, Python
 |  186 bytes | ▉     | <100 ms | ▏     | [2016, Day 09](2016/09), Part 2, Python
 |  320 bytes | █▌    | <100 ms | ▏     | [2016, Day 10](2016/10), Part 1, Python
 |  336 bytes | █▋    | <100 ms | ▏     | [2016, Day 10](2016/10), Part 2, Python
 |  640 bytes | ██▉   |   ~15 s | ██    | [2016, Day 11](2016/11), Part 1, Python (without canonicalization)
 |  701 bytes | ███▏  |    ~6 s | █▊    | [2016, Day 11](2016/11), Part 2, Python (with canonicalization)
+|  270 bytes | █▎    | ~500 ms | ▊     | [2016, Day 12](2016/12), Part 1, Python
+|  275 bytes | █▍    |   ~20 s | ██▏   | [2016, Day 12](2016/12), Part 2, Python
 |  236 bytes | █▏    | <100 ms | ▏     | [2016, Day 13](2016/13), Part 1, Python
 |  253 bytes | █▎    | <100 ms | ▏     | [2016, Day 13](2016/13), Part 2, Python
 |  198 bytes | █     |    ~2 s | █▎    | [2016, Day 14](2016/14), Part 1, Python
@@ -120,6 +125,8 @@
 |  383 bytes | █▊    | <100 ms | ▏     | [2017, Day 07](2017/07), Part 2, Python
 |  291 bytes | █▍    | <100 ms | ▏     | [2017, Day 08](2017/08), Part 1, Python
 |  303 bytes | █▍    | <100 ms | ▏     | [2017, Day 08](2017/08), Part 2, Python
+|  143 bytes | ▊     | <100 ms | ▏     | [2017, Day 09](2017/09), Part 1, Python
+|  109 bytes | ▋     | <100 ms | ▏     | [2017, Day 09](2017/09), Part 2, Python
 |  170 bytes | ▉     | <100 ms | ▏     | [2017, Day 10](2017/10), Part 1, Python
 |  253 bytes | █▎    | <100 ms | ▏     | [2017, Day 10](2017/10), Part 2, Python
 |  167 bytes | ▉     | <100 ms | ▏     | [2017, Day 11](2017/11), Part 1, Python
@@ -135,15 +142,17 @@
 |  234 bytes | █▏    | ~100 ms | ▏     | [2017, Day 16](2017/16), Part 1, Python
 |  309 bytes | █▌    | ~750 ms | ▉     | [2017, Day 16](2017/16), Part 2, Python
 |   80 bytes | ▌     | <100 ms | ▏     | [2017, Day 17](2017/17), Part 1, Python (full simulation with arrays)
-|  136 bytes | ▊     |   ~10 h | █████ | [2017, Day 17](2017/17), Part 2, Python (full simulation with circular list)
+|  136 bytes | ▊     |   ~10 h | █████ | [2017, Day 17](2017/17), Part 2, Python (full simulation with circular list) (estimated)
 |  299 bytes | █▍    |    ~8 m | ███▍  | [2017, Day 17](2017/17), Part 2, C (full simulation with circular list)
 |   90 bytes | ▌     |   ~12 s | ██    | [2017, Day 17](2017/17), Part 2, Python (tracking)
 |  355 bytes | █▋    | <100 ms | ▏     | [2017, Day 18](2017/18), Part 1, Python
 |  548 bytes | ██▌   | ~200 ms | ▍     | [2017, Day 18](2017/18), Part 2, Python
 |  262 bytes | █▎    | <100 ms | ▏     | [2017, Day 19](2017/19), Part 1, Python
 |  242 bytes | █▏    | <100 ms | ▏     | [2017, Day 19](2017/19), Part 2, Python
+|  279 bytes | █▍    | <100 ms | ▏     | [2017, Day 19](2017/19), Parts 1+2, Python
 |  210 bytes | █     | ~350 ms | ▋     | [2017, Day 20](2017/20), Part 1, Python
 |  290 bytes | █▍    | ~350 ms | ▋     | [2017, Day 20](2017/20), Part 2, Python
+|  452 bytes | ██▏   |    ~3 s | █▍    | [2017, Day 21](2017/21), Parts 1+2, Python
 |  220 bytes | █▏    | <100 ms | ▏     | [2017, Day 22](2017/22), Part 1, Python
 |  229 bytes | █▏    |    ~5 s | █▋    | [2017, Day 22](2017/22), Part 2, Python
 |  321 bytes | █▌    | <100 ms | ▏     | [2017, Day 23](2017/23), Part 1, Python
@@ -169,7 +178,8 @@
 |  232 bytes | █▏    | <100 ms | ▏     | [2018, Day 08](2018/08), Part 2, Python
 |  204 bytes | █     | ~500 ms | ▊     | [2018, Day 09](2018/09), Part 1, Python (array)
 |  276 bytes | █▍    |   ~30 s | ██▎   | [2018, Day 09](2018/09), Part 2, Python (CDLL)
-|  427 bytes | ██    | ~200 ms | ▍     | [2018, Day 09](2018/09), Part 2, C (CDLL)
+|  427 bytes | ██    | ~200 ms | ▍     | [2018, Day 09](2018/09), Part 2, C (CDLL) (including compilation)
+|  365 bytes | █▊    | <100 ms | ▏     | [2018, Day 10](2018/10), Parts 1+2, Python
 |  201 bytes | █     | ~150 ms | ▎     | [2018, Day 11](2018/11), Part 1, Python
 |  260 bytes | █▎    |   ~10 m | ███▌  | [2018, Day 11](2018/11), Part 2, Python (naive)
 |  305 bytes | █▌    |   ~25 s | ██▎   | [2018, Day 11](2018/11), Part 2, Python (pre-summed matrix)
@@ -184,12 +194,17 @@
 |  158 bytes | ▊     | ~400 ms | ▋     | [2018, Day 14](2018/14), Part 1, Python
 |  177 bytes | ▉     |   ~20 s | ██▏   | [2018, Day 14](2018/14), Part 2, Python
 |  314 bytes | █▌    | ~500 ms | ▊     | [2018, Day 14](2018/14), Part 2, C
+| 1071 bytes | ████▊ |   ~20 s | ██▏   | [2018, Day 15](2018/15), Parts 1+2, Python
 |  631 bytes | ██▉   | <100 ms | ▏     | [2018, Day 16](2018/16), Part 1, Python
 |  812 bytes | ███▋  | <100 ms | ▏     | [2018, Day 16](2018/16), Part 2, Python
+|  725 bytes | ███▎  |    ~2 s | █▎    | [2018, Day 17](2018/17), Parts 1+2, Python
 |  457 bytes | ██▏   | <100 ms | ▏     | [2018, Day 18](2018/18), Part 1, Python
 |  562 bytes | ██▌   |    ~3 s | █▍    | [2018, Day 18](2018/18), Part 2, Python
 |  661 bytes | ███   |    ~3 s | █▍    | [2018, Day 19](2018/19), Part 1, Python (plain simulation)
 |  704 bytes | ███▏  |    ~1 s | █     | [2018, Day 19](2018/19), Part 2, Python (host computation)
+|  368 bytes | █▊    | ~350 ms | ▋     | [2018, Day 20](2018/20), Parts 1+2, Python (shortcut)
+|  423 bytes | ██    | ~350 ms | ▋     | [2018, Day 20](2018/20), Parts 1+2, Python (correct)
+|  247 bytes | █▎    | ~100 ms | ▏     | [2018, Day 20](2018/20), Parts 1+2, Python (new)
 |  130 bytes | ▋     | <100 ms | ▏     | [2018, Day 21](2018/21), Part 1, Python (host computation)
 |  195 bytes | █     | <100 ms | ▏     | [2018, Day 21](2018/21), Part 2, Python (host computation)
 |  279 bytes | █▍    | <100 ms | ▏     | [2018, Day 22](2018/22), Part 1, Python
@@ -197,6 +212,7 @@
 |  601 bytes | ██▊   |    ~4 s | █▌    | [2018, Day 22](2018/22), Part 2, Python (optimized)
 |  150 bytes | ▊     | <100 ms | ▏     | [2018, Day 23](2018/23), Part 1, Python
 |  356 bytes | █▋    | ~500 ms | ▊     | [2018, Day 23](2018/23), Part 2, Python
+|  839 bytes | ███▊  |    ~5 s | █▋    | [2018, Day 24](2018/24), Parts 1+2, Python
 |  271 bytes | █▎    |    ~7 s | █▊    | [2018, Day 25](2018/25), Part 1, Python
 |   48 bytes | ▍     | <100 ms | ▏     | [2019, Day 01](2019/01), Part 1, Python
 |   80 bytes | ▌     | <100 ms | ▏     | [2019, Day 01](2019/01), Part 2, Python
@@ -297,6 +313,7 @@
 |  504 bytes | ██▎   | ~300 ms | ▌     | [2020, Day 19](2020/19), Part 2, Python
 |  347 bytes | █▋    | <100 ms | ▏     | [2020, Day 20](2020/20), Part 1, Python
 |  879 bytes | ███▉  | ~150 ms | ▎     | [2020, Day 20](2020/20), Part 2, Python
+|  341 bytes | █▋    | <100 ms | ▏     | [2020, Day 21](2020/21), Parts 1+2, Python
 |  217 bytes | █▏    | <100 ms | ▏     | [2020, Day 22](2020/22), Part 1, Python
 |  358 bytes | █▋    |  ~2.5 s | █▍    | [2020, Day 22](2020/22), Part 2, Python
 |  197 bytes | █     | <100 ms | ▏     | [2020, Day 23](2020/23), Part 1, Python
@@ -363,6 +380,7 @@
 |  181 bytes | ▉     | ~350 ms | ▋     | [2021, Day 25](2021/25), Part 1, Python (strings)
 |   82 bytes | ▌     | <100 ms | ▏     | [2022, Day 01](2022/01), Part 1, Python
 |   95 bytes | ▌     | <100 ms | ▏     | [2022, Day 01](2022/01), Part 2, Python
+|  256 bytes | █▎    |    ~2 s | █▎    | [2022, Day 01](2022/01), Parts 1+2, x86 DOS Assembly (assembled)
 |  101 bytes | ▌     | <100 ms | ▏     | [2022, Day 02](2022/02), Part 1, Python
 |   91 bytes | ▌     | <100 ms | ▏     | [2022, Day 02](2022/02), Part 2, Python
 |  122 bytes | ▋     | <100 ms | ▏     | [2022, Day 03](2022/03), Part 1, Python
@@ -373,6 +391,7 @@
 |  276 bytes | █▍    | <100 ms | ▏     | [2022, Day 05](2022/05), Part 2, Python
 |   86 bytes | ▌     | <100 ms | ▏     | [2022, Day 06](2022/06), Part 1, Python
 |   88 bytes | ▌     | <100 ms | ▏     | [2022, Day 06](2022/06), Part 2, Python
+|  261 bytes | █▎    | <100 ms | ▏     | [2022, Day 07](2022/07), Parts 1+2, Python
 |  220 bytes | █▏    | <100 ms | ▏     | [2022, Day 08](2022/08), Part 1, Python
 |  224 bytes | █▏    | <100 ms | ▏     | [2022, Day 08](2022/08), Part 2, Python
 |  235 bytes | █▏    | <100 ms | ▏     | [2022, Day 09](2022/09), Part 1, Python (coordinate tuples)
@@ -383,6 +402,7 @@
 |  164 bytes | ▉     | <100 ms | ▏     | [2022, Day 10](2022/10), Part 2, Python
 |  325 bytes | █▌    | <100 ms | ▏     | [2022, Day 11](2022/11), Part 1, Python
 |  343 bytes | █▋    |  ~3.5 s | █▌    | [2022, Day 11](2022/11), Part 2, Python
+|  312 bytes | █▌    | <100 ms | ▏     | [2022, Day 12](2022/12), Parts 1+2, Python
 |  276 bytes | █▍    | <100 ms | ▏     | [2022, Day 13](2022/13), Part 1, Python
 |  264 bytes | █▎    | <100 ms | ▏     | [2022, Day 13](2022/13), Part 2, Python (with proper parsing and comparison)
 |  165 bytes | ▉     | <100 ms | ▏     | [2022, Day 13](2022/13), Part 2, Python (shortcut, list-based)
@@ -410,17 +430,24 @@
 |  277 bytes | █▍    |    ~2 s | █▎    | [2022, Day 20](2022/20), Part 2, Python (linked list)
 |  170 bytes | ▉     | <100 ms | ▏     | [2022, Day 20](2022/20), Part 1, Python (order table)
 |  189 bytes | █     |  ~1.5 s | █▏    | [2022, Day 20](2022/20), Part 2, Python (order table)
+|  220 bytes | █▏    |  ~1.5 s | █▏    | [2022, Day 20](2022/20), Parts 1+2, Python (order table)
+|  614 bytes | ██▊   | ~600 ms | ▊     | [2022, Day 20](2022/20), Parts 1+2, C (linked list)
+|  519 bytes | ██▍   | ~200 ms | ▍     | [2022, Day 20](2022/20), Parts 1+2, C (order table)
 |  250 bytes | █▎    | <100 ms | ▏     | [2022, Day 21](2022/21), Part 1, Python
 |  472 bytes | ██▏   | <100 ms | ▏     | [2022, Day 21](2022/21), Part 2, Python (equation inversion)
+|  492 bytes | ██▎   | <100 ms | ▏     | [2022, Day 21](2022/21), Parts 1+2, Python (equation inversion)
 |  318 bytes | █▌    | <100 ms | ▏     | [2022, Day 21](2022/21), Part 2, Python (linear solver)
+|  330 bytes | █▌    | <100 ms | ▏     | [2022, Day 21](2022/21), Parts 1+2, Python (linear solver)
 |  106 bytes | ▋     | ~500 ms | ▊     | [2022, Day 21](2022/21), Part 1, Python (evil `exec` hackery)
 |  356 bytes | █▋    | <100 ms | ▏     | [2022, Day 22](2022/22), Part 1, Python
 |  649 bytes | ██▉   | ~150 ms | ▎     | [2022, Day 22](2022/22), Part 2, Python (automatic portals)
 |  557 bytes | ██▌   | <100 ms | ▏     | [2022, Day 22](2022/22), Part 2, Python (hard-coded portals)
 |  424 bytes | ██    | ~150 ms | ▎     | [2022, Day 23](2022/23), Part 1, Python
 |  333 bytes | █▋    |   ~15 s | ██    | [2022, Day 23](2022/23), Part 2, Python
+|  441 bytes | ██    |   ~15 s | ██    | [2022, Day 23](2022/23), Parts 1+2, Python
 |  395 bytes | █▉    | ~500 ms | ▊     | [2022, Day 24](2022/24), Part 1, Python
 |  449 bytes | ██▏   |  ~1.5 s | █▏    | [2022, Day 24](2022/24), Part 2, Python
+|  466 bytes | ██▏   |  ~1.5 s | █▏    | [2022, Day 24](2022/24), Parts 1+2, Python
 |  169 bytes | ▉     | <100 ms | ▏     | [2022, Day 25](2022/25), Part 1, Python (with conversions)
 |  199 bytes | █     | <100 ms | ▏     | [2022, Day 25](2022/25), Part 1, Python (direct addition)
 |   88 bytes | ▌     | <100 ms | ▏     | [2023, Day 01](2023/01), Part 1, Python
@@ -499,8 +526,10 @@
 |  172 bytes | ▉     | <100 ms | ▏     | [2024, Day 04](2024/04), Part 2, Python
 |  199 bytes | █     | ~150 ms | ▎     | [2024, Day 05](2024/05), Part 1, Python
 |  283 bytes | █▍    | ~300 ms | ▌     | [2024, Day 05](2024/05), Part 2, Python
+|  299 bytes | █▍    | ~300 ms | ▌     | [2024, Day 05](2024/05), Parts 1+2, Python
 |  193 bytes | █     | <100 ms | ▏     | [2024, Day 06](2024/06), Part 1, Python
 |  318 bytes | █▌    |   ~25 s | ██▎   | [2024, Day 06](2024/06), Part 2, Python
+|  350 bytes | █▋    |   ~25 s | ██▎   | [2024, Day 06](2024/06), Parts 1+2, Python
 |  148 bytes | ▊     | ~250 ms | ▌     | [2024, Day 07](2024/07), Part 1, Python
 |  182 bytes | ▉     |   ~15 s | ██    | [2024, Day 07](2024/07), Part 2, Python (naive)
 |  209 bytes | █     |  ~3.5 s | █▌    | [2024, Day 07](2024/07), Part 2, Python (optimized)
@@ -527,6 +556,7 @@
 |  436 bytes | ██    | ~600 ms | ▊     | [2024, Day 15](2024/15), Part 2, Python
 |  276 bytes | █▍    |    ~2 s | █▎    | [2024, Day 16](2024/16), Part 1, Python
 |  347 bytes | █▋    |  ~3.5 s | █▌    | [2024, Day 16](2024/16), Part 2, Python
+|  359 bytes | █▋    |  ~3.5 s | █▌    | [2024, Day 16](2024/16), Parts 1+2, Python
 |  279 bytes | █▍    | <100 ms | ▏     | [2024, Day 17](2024/17), Part 1, Python
 |  201 bytes | █     | <100 ms | ▏     | [2024, Day 17](2024/17), Part 2, Python (puzzle input specific)
 |  391 bytes | █▉    | <100 ms | ▏     | [2024, Day 17](2024/17), Part 2, Python (generic)
@@ -541,6 +571,7 @@
 |  510 bytes | ██▍   | <100 ms | ▏     | [2024, Day 21](2024/21), Part 2, Python
 |  120 bytes | ▋     |  ~2.5 s | █▍    | [2024, Day 22](2024/22), Part 1, Python
 |  238 bytes | █▏    |   ~10 s | █▉    | [2024, Day 22](2024/22), Part 2, Python
+|  451 bytes | ██▏   | ~150 ms | ▎     | [2024, Day 22](2024/22), Parts 1+2, C
 |  257 bytes | █▎    | <100 ms | ▏     | [2024, Day 23](2024/23), Part 1, Python
 |  241 bytes | █▏    | <100 ms | ▏     | [2024, Day 23](2024/23), Part 2, Python
 |  270 bytes | █▎    | <100 ms | ▏     | [2024, Day 24](2024/24), Part 1, Python
@@ -554,6 +585,7 @@
 |   91 bytes | ▌     | ~250 ms | ▌     | [2025, Day 03](2025/03), Part 1, Python (brute force)
 |  151 bytes | ▊     | <100 ms | ▏     | [2025, Day 03](2025/03), Part 2, Python (greedy algorithm)
 |  191 bytes | █     | ~300 ms | ▌     | [2025, Day 03](2025/03), Part 2, Python (DFS+memoization)
+|  205 bytes | █     | ~300 ms | ▌     | [2025, Day 03](2025/03), Parts 1+2, Python (DFS+memoization)
 |  168 bytes | ▉     | <100 ms | ▏     | [2025, Day 04](2025/04), Part 1, Python
 |  203 bytes | █     | ~700 ms | ▉     | [2025, Day 04](2025/04), Part 2, Python
 |  136 bytes | ▊     | <100 ms | ▏     | [2025, Day 05](2025/05), Part 1, Python
@@ -584,15 +616,18 @@
 |-----------:|:------|:-------------------
 | 1128 bytes | █████ | [2019, Day 17](2019/17), Part 2, Python
 | 1106 bytes | ████▉ | [2019, Day 25](2019/25), Part 1, Python
+| 1071 bytes | ████▊ | [2018, Day 15](2018/15), Parts 1+2, Python
 | 1046 bytes | ████▋ | [2025, Day 10](2025/10), Part 2, Python (handwritten algebra)
 | 1000 bytes | ████▌ | [2021, Day 23](2021/23), Part 2, Python
 |  982 bytes | ████▍ | [2021, Day 23](2021/23), Part 1, Python
 |  879 bytes | ███▉  | [2020, Day 20](2020/20), Part 2, Python
 |  842 bytes | ███▊  | [2019, Day 18](2019/18), Part 2, Python
+|  839 bytes | ███▊  | [2018, Day 24](2018/24), Parts 1+2, Python
 |  812 bytes | ███▋  | [2018, Day 16](2018/16), Part 2, Python
 |  789 bytes | ███▌  | [2023, Day 23](2023/23), Part 2, Python (generating and running C code)
 |  773 bytes | ███▌  | [2019, Day 15](2019/15), Part 2, Python
 |  738 bytes | ███▍  | [2019, Day 23](2019/23), Part 2, Python
+|  725 bytes | ███▎  | [2018, Day 17](2018/17), Parts 1+2, Python
 |  704 bytes | ███▏  | [2018, Day 19](2018/19), Part 2, Python (host computation)
 |  701 bytes | ███▏  | [2016, Day 11](2016/11), Part 2, Python (with canonicalization)
 |  701 bytes | ███▏  | [2019, Day 10](2019/10), Part 2, Python (with visualization)
@@ -609,6 +644,7 @@
 |  631 bytes | ██▉   | [2018, Day 16](2018/16), Part 1, Python
 |  622 bytes | ██▉   | [2021, Day 18](2021/18), Part 2, Python
 |  614 bytes | ██▊   | [2018, Day 22](2018/22), Part 2, Python (simple)
+|  614 bytes | ██▊   | [2022, Day 20](2022/20), Parts 1+2, C (linked list)
 |  610 bytes | ██▊   | [2021, Day 19](2021/19), Part 2, Python
 |  603 bytes | ██▊   | [2019, Day 07](2019/07), Part 2, Python
 |  601 bytes | ██▊   | [2018, Day 22](2018/22), Part 2, Python (optimized)
@@ -633,6 +669,7 @@
 |  528 bytes | ██▍   | [2020, Day 16](2020/16), Part 2, Python
 |  525 bytes | ██▍   | [2023, Day 19](2023/19), Part 2, Python
 |  519 bytes | ██▍   | [2019, Day 19](2019/19), Part 2, Python (edge walking)
+|  519 bytes | ██▍   | [2022, Day 20](2022/20), Parts 1+2, C (order table)
 |  517 bytes | ██▍   | [2019, Day 13](2019/13), Part 2, Python
 |  515 bytes | ██▍   | [2023, Day 20](2023/20), Part 2, Python (simulation)
 |  511 bytes | ██▍   | [2022, Day 19](2022/19), Part 2, Python
@@ -644,6 +681,7 @@
 |  499 bytes | ██▎   | [2019, Day 11](2019/11), Part 1, Python
 |  498 bytes | ██▎   | [2023, Day 22](2023/22), Part 1, Python
 |  494 bytes | ██▎   | [2019, Day 19](2019/19), Part 1, Python (brute force)
+|  492 bytes | ██▎   | [2022, Day 21](2022/21), Parts 1+2, Python (equation inversion)
 |  488 bytes | ██▎   | [2019, Day 21](2019/21), Part 1, Python
 |  480 bytes | ██▎   | [2018, Day 13](2018/13), Part 1, Python
 |  478 bytes | ██▎   | [2024, Day 21](2024/21), Part 1, Python
@@ -651,28 +689,34 @@
 |  473 bytes | ██▏   | [2019, Day 12](2019/12), Part 2, Python (derived from part 1 solution)
 |  472 bytes | ██▏   | [2022, Day 21](2022/21), Part 2, Python (equation inversion)
 |  468 bytes | ██▏   | [2022, Day 17](2022/17), Part 2, Python
+|  466 bytes | ██▏   | [2022, Day 24](2022/24), Parts 1+2, Python
 |  466 bytes | ██▏   | [2023, Day 16](2023/16), Part 2, Python
 |  462 bytes | ██▏   | [2019, Day 07](2019/07), Part 1, Python
 |  457 bytes | ██▏   | [2018, Day 18](2018/18), Part 1, Python
 |  455 bytes | ██▏   | [2021, Day 08](2021/08), Part 2, Python
+|  452 bytes | ██▏   | [2017, Day 21](2017/21), Parts 1+2, Python
 |  452 bytes | ██▏   | [2023, Day 25](2023/25), Part 1, Python
+|  451 bytes | ██▏   | [2024, Day 22](2024/22), Parts 1+2, C
 |  449 bytes | ██▏   | [2022, Day 24](2022/24), Part 2, Python
 |  446 bytes | ██    | [2020, Day 04](2020/04), Part 2, Python
 |  442 bytes | ██    | [2018, Day 11](2018/11), Part 2, C (optimized pre-summed matrix)
+|  441 bytes | ██    | [2022, Day 23](2022/23), Parts 1+2, Python
 |  438 bytes | ██    | [2021, Day 16](2021/16), Part 2, Python
 |  436 bytes | ██    | [2024, Day 15](2024/15), Part 2, Python
 |  434 bytes | ██    | [2023, Day 19](2023/19), Part 1, Python
 |  432 bytes | ██    | [2019, Day 13](2019/13), Part 1, Python
 |  432 bytes | ██    | [2019, Day 20](2019/20), Part 1, Python
 |  431 bytes | ██    | [2020, Day 19](2020/19), Part 1, Python
-|  427 bytes | ██    | [2018, Day 09](2018/09), Part 2, C (CDLL)
+|  427 bytes | ██    | [2018, Day 09](2018/09), Part 2, C (CDLL) (including compilation)
 |  425 bytes | ██    | [2016, Day 24](2016/24), Part 2, Python
 |  425 bytes | ██    | [2021, Day 22](2021/22), Part 2, Python (naive approach with coordinate compression)
 |  425 bytes | ██    | [2023, Day 23](2023/23), Part 2, Python (graph DFS using sets)
 |  424 bytes | ██    | [2022, Day 23](2022/23), Part 1, Python
+|  423 bytes | ██    | [2018, Day 20](2018/20), Parts 1+2, Python (correct)
 |  423 bytes | ██    | [2023, Day 05](2023/05), Part 2, Python (interval processing)
 |  422 bytes | ██    | [2021, Day 15](2021/15), Part 2, Python (Dijkstra)
 |  421 bytes | ██    | [2023, Day 07](2023/07), Part 2, Python
+|  419 bytes | █▉    | [2015, Day 07](2015/07), Parts 1+2, Python
 |  419 bytes | █▉    | [2016, Day 24](2016/24), Part 1, Python
 |  418 bytes | █▉    | [2019, Day 09](2019/09), Part 1, Python
 |  418 bytes | █▉    | [2019, Day 09](2019/09), Part 2, Python
@@ -702,10 +746,12 @@
 |  374 bytes | █▊    | [2023, Day 14](2023/14), Part 2, Python (complex numbers)
 |  373 bytes | █▊    | [2020, Day 11](2020/11), Part 2, Python
 |  371 bytes | █▊    | [2019, Day 10](2019/10), Part 1, Python
+|  368 bytes | █▊    | [2018, Day 20](2018/20), Parts 1+2, Python (shortcut)
 |  368 bytes | █▊    | [2019, Day 12](2019/12), Part 2, Python (full axis separation)
 |  367 bytes | █▊    | [2016, Day 23](2016/23), Part 1, Python
 |  367 bytes | █▊    | [2023, Day 17](2023/17), Part 2, Python
 |  366 bytes | █▊    | [2022, Day 17](2022/17), Part 1, Python
+|  365 bytes | █▊    | [2018, Day 10](2018/10), Parts 1+2, Python
 |  365 bytes | █▊    | [2021, Day 20](2021/20), Part 1, Python
 |  365 bytes | █▊    | [2023, Day 12](2023/12), Part 1, Python (brute force)
 |  362 bytes | █▊    | [2024, Day 20](2024/20), Part 2, Python
@@ -713,6 +759,7 @@
 |  361 bytes | █▋    | [2021, Day 25](2021/25), Part 1, Python (2D array)
 |  359 bytes | █▋    | [2018, Day 04](2018/04), Part 1, Python
 |  359 bytes | █▋    | [2018, Day 04](2018/04), Part 2, Python
+|  359 bytes | █▋    | [2024, Day 16](2024/16), Parts 1+2, Python
 |  358 bytes | █▋    | [2020, Day 22](2020/22), Part 2, Python
 |  358 bytes | █▋    | [2023, Day 21](2023/21), Part 2, Python (edge only)
 |  357 bytes | █▋    | [2018, Day 06](2018/06), Part 1, Python
@@ -727,6 +774,7 @@
 |  351 bytes | █▋    | [2022, Day 14](2022/14), Part 2, Python (complex numbers)
 |  350 bytes | █▋    | [2015, Day 18](2015/18), Part 2, Python
 |  350 bytes | █▋    | [2023, Day 17](2023/17), Part 1, Python
+|  350 bytes | █▋    | [2024, Day 06](2024/06), Parts 1+2, Python
 |  347 bytes | █▋    | [2020, Day 11](2020/11), Part 1, Python (with 2D arrays)
 |  347 bytes | █▋    | [2020, Day 20](2020/20), Part 1, Python
 |  347 bytes | █▋    | [2024, Day 16](2024/16), Part 2, Python
@@ -739,6 +787,7 @@
 |  342 bytes | █▋    | [2019, Day 05](2019/05), Part 2, Python
 |  342 bytes | █▋    | [2021, Day 04](2021/04), Part 1, Python
 |  341 bytes | █▋    | [2017, Day 14](2017/14), Part 1, Python
+|  341 bytes | █▋    | [2020, Day 21](2020/21), Parts 1+2, Python
 |  340 bytes | █▋    | [2022, Day 15](2022/15), Part 2, Python (heuristics and boundary intersection)
 |  340 bytes | █▋    | [2022, Day 16](2022/16), Part 1, Python (DFS only)
 |  340 bytes | █▋    | [2023, Day 18](2023/18), Part 1, Python (BFS filling)
@@ -754,6 +803,7 @@
 |  333 bytes | █▋    | [2022, Day 23](2022/23), Part 2, Python
 |  332 bytes | █▌    | [2022, Day 14](2022/14), Part 1, Python (complex numbers)
 |  332 bytes | █▌    | [2023, Day 03](2023/03), Part 2, Python (complex number dictionary)
+|  330 bytes | █▌    | [2022, Day 21](2022/21), Parts 1+2, Python (linear solver)
 |  329 bytes | █▌    | [2023, Day 21](2023/21), Part 2, Python (full simulation)
 |  328 bytes | █▌    | [2020, Day 17](2020/17), Part 1, Python
 |  328 bytes | █▌    | [2021, Day 09](2021/09), Part 2, Python (using low point seeds)
@@ -763,6 +813,7 @@
 |  325 bytes | █▌    | [2022, Day 11](2022/11), Part 1, Python
 |  325 bytes | █▌    | [2024, Day 12](2024/12), Part 2, Python
 |  323 bytes | █▌    | [2023, Day 12](2023/12), Part 1, Python (approach from part 2)
+|  321 bytes | █▌    | [2016, Day 08](2016/08), Parts 1+2, Python
 |  321 bytes | █▌    | [2017, Day 23](2017/23), Part 1, Python
 |  321 bytes | █▌    | [2021, Day 11](2021/11), Part 1, Python
 |  321 bytes | █▌    | [2021, Day 11](2021/11), Part 2, Python
@@ -775,15 +826,18 @@
 |  314 bytes | █▌    | [2018, Day 14](2018/14), Part 2, C
 |  314 bytes | █▌    | [2019, Day 14](2019/14), Part 1, Python
 |  314 bytes | █▌    | [2022, Day 14](2022/14), Part 2, Python (sweep approach)
+|  312 bytes | █▌    | [2022, Day 12](2022/12), Parts 1+2, Python
 |  311 bytes | █▌    | [2021, Day 09](2021/09), Part 2, Python (using arbitrary seeds)
 |  310 bytes | █▌    | [2023, Day 11](2023/11), Part 1, Python (duplicating rows and columns)
 |  309 bytes | █▌    | [2017, Day 16](2017/16), Part 2, Python
 |  307 bytes | █▌    | [2023, Day 11](2023/11), Part 1, Python (coordinate translation)
+|  306 bytes | █▌    | [2022, Day 03](2022/03), Parts 1+2, x86 DOS Assembly (assembled)
 |  305 bytes | █▌    | [2018, Day 11](2018/11), Part 2, Python (pre-summed matrix)
 |  303 bytes | █▍    | [2017, Day 08](2017/08), Part 2, Python
 |  303 bytes | █▍    | [2018, Day 11](2018/11), Part 2, Python (SAT)
 |  303 bytes | █▍    | [2025, Day 10](2025/10), Part 1, Python
 |  299 bytes | █▍    | [2017, Day 17](2017/17), Part 2, C (full simulation with circular list)
+|  299 bytes | █▍    | [2024, Day 05](2024/05), Parts 1+2, Python
 |  298 bytes | █▍    | [2015, Day 13](2015/13), Part 2, Python
 |  297 bytes | █▍    | [2021, Day 16](2021/16), Part 1, Python
 |  296 bytes | █▍    | [2022, Day 09](2022/09), Part 2, Python (coordinate tuples)
@@ -807,6 +861,7 @@
 |  282 bytes | █▍    | [2022, Day 05](2022/05), Part 1, Python
 |  281 bytes | █▍    | [2015, Day 19](2015/19), Part 2, Python (greedy DFS)
 |  281 bytes | █▍    | [2021, Day 24](2021/24), Part 1, Python
+|  279 bytes | █▍    | [2017, Day 19](2017/19), Parts 1+2, Python
 |  279 bytes | █▍    | [2018, Day 22](2018/22), Part 1, Python
 |  279 bytes | █▍    | [2022, Day 09](2022/09), Part 2, Python (complex numbers)
 |  279 bytes | █▍    | [2024, Day 17](2024/17), Part 1, Python
@@ -821,12 +876,14 @@
 |  276 bytes | █▍    | [2022, Day 13](2022/13), Part 1, Python
 |  276 bytes | █▍    | [2024, Day 16](2024/16), Part 1, Python
 |  275 bytes | █▍    | [2015, Day 19](2015/19), Part 1, Python
+|  275 bytes | █▍    | [2016, Day 12](2016/12), Part 2, Python
 |  275 bytes | █▍    | [2021, Day 05](2021/05), Part 1, Python (using part 2 approach)
 |  274 bytes | █▎    | [2023, Day 07](2023/07), Part 1, Python
 |  273 bytes | █▎    | [2016, Day 17](2016/17), Part 1, Python
 |  271 bytes | █▎    | [2016, Day 14](2016/14), Part 2, Python
 |  271 bytes | █▎    | [2018, Day 25](2018/25), Part 1, Python
 |  271 bytes | █▎    | [2019, Day 05](2019/05), Part 1, Python
+|  270 bytes | █▎    | [2016, Day 12](2016/12), Part 1, Python
 |  270 bytes | █▎    | [2024, Day 24](2024/24), Part 1, Python
 |  269 bytes | █▎    | [2019, Day 24](2019/24), Part 1, Python
 |  269 bytes | █▎    | [2020, Day 11](2020/11), Part 1, Python (with dictionaries)
@@ -841,6 +898,7 @@
 |  262 bytes | █▎    | [2017, Day 19](2017/19), Part 1, Python
 |  262 bytes | █▎    | [2022, Day 18](2022/18), Part 2, Python
 |  262 bytes | █▎    | [2024, Day 18](2024/18), Part 2, Python (brute force)
+|  261 bytes | █▎    | [2022, Day 07](2022/07), Parts 1+2, Python
 |  260 bytes | █▎    | [2018, Day 05](2018/05), Part 2, Python (single-pass)
 |  260 bytes | █▎    | [2018, Day 11](2018/11), Part 2, Python (naive)
 |  260 bytes | █▎    | [2023, Day 13](2023/13), Part 2, Python
@@ -848,6 +906,7 @@
 |  258 bytes | █▎    | [2020, Day 08](2020/08), Part 2, Python
 |  258 bytes | █▎    | [2021, Day 12](2021/12), Part 2, Python
 |  257 bytes | █▎    | [2024, Day 23](2024/23), Part 1, Python
+|  256 bytes | █▎    | [2022, Day 01](2022/01), Parts 1+2, x86 DOS Assembly (assembled)
 |  255 bytes | █▎    | [2018, Day 06](2018/06), Part 2, Python
 |  255 bytes | █▎    | [2025, Day 08](2025/08), Part 2, Python
 |  254 bytes | █▎    | [2021, Day 22](2021/22), Part 1, Python
@@ -858,6 +917,7 @@
 |  251 bytes | █▎    | [2021, Day 10](2021/10), Part 2, Python
 |  251 bytes | █▎    | [2024, Day 18](2024/18), Part 1, Python
 |  250 bytes | █▎    | [2022, Day 21](2022/21), Part 1, Python
+|  247 bytes | █▎    | [2018, Day 20](2018/20), Parts 1+2, Python (new)
 |  247 bytes | █▎    | [2024, Day 08](2024/08), Part 1, Python
 |  247 bytes | █▎    | [2025, Day 11](2025/11), Part 2, Python (partial paths)
 |  246 bytes | █▎    | [2018, Day 07](2018/07), Part 1, Python
@@ -870,6 +930,7 @@
 |  240 bytes | █▏    | [2015, Day 19](2015/19), Part 2, Python (dumb DFS)
 |  240 bytes | █▏    | [2025, Day 10](2025/10), Part 2, Python (using SciPy)
 |  239 bytes | █▏    | [2024, Day 11](2024/11), Part 2, Python (type-and-frequency)
+|  238 bytes | █▏    | [2015, Day 24](2015/24), Parts 1+2, Python (proper algorithm)
 |  238 bytes | █▏    | [2023, Day 08](2023/08), Part 2, Python
 |  238 bytes | █▏    | [2024, Day 22](2024/22), Part 2, Python
 |  237 bytes | █▏    | [2021, Day 13](2021/13), Part 1, Python
@@ -898,6 +959,7 @@
 |  220 bytes | █▏    | [2017, Day 22](2017/22), Part 1, Python
 |  220 bytes | █▏    | [2021, Day 12](2021/12), Part 1, Python
 |  220 bytes | █▏    | [2022, Day 08](2022/08), Part 1, Python
+|  220 bytes | █▏    | [2022, Day 20](2022/20), Parts 1+2, Python (order table)
 |  219 bytes | █▏    | [2024, Day 10](2024/10), Part 1, Python
 |  217 bytes | █▏    | [2020, Day 22](2020/22), Part 1, Python
 |  216 bytes | █     | [2021, Day 17](2021/17), Part 2, Python
@@ -916,6 +978,7 @@
 |  208 bytes | █     | [2021, Day 10](2021/10), Part 1, Python
 |  208 bytes | █     | [2025, Day 11](2025/11), Part 2, Python (tagging)
 |  206 bytes | █     | [2024, Day 19](2024/19), Part 2, Python
+|  205 bytes | █     | [2025, Day 03](2025/03), Parts 1+2, Python (DFS+memoization)
 |  204 bytes | █     | [2018, Day 09](2018/09), Part 1, Python (array)
 |  204 bytes | █     | [2020, Day 16](2020/16), Part 1, Python
 |  203 bytes | █     | [2015, Day 14](2015/14), Part 2, Python
@@ -962,6 +1025,7 @@
 |  185 bytes | ▉     | [2023, Day 14](2023/14), Part 1, Python (complex numbers)
 |  184 bytes | ▉     | [2023, Day 02](2023/02), Part 2, Python
 |  184 bytes | ▉     | [2023, Day 14](2023/14), Part 1, Python (coordinate tuples)
+|  183 bytes | ▉     | [2022, Day 02](2022/02), Parts 1+2, x86 DOS Assembly (assembled)
 |  182 bytes | ▉     | [2024, Day 07](2024/07), Part 2, Python (naive)
 |  182 bytes | ▉     | [2024, Day 13](2024/13), Part 1, Python
 |  181 bytes | ▉     | [2016, Day 22](2016/22), Part 2, Python
@@ -987,6 +1051,7 @@
 |  173 bytes | ▉     | [2016, Day 16](2016/16), Part 1, Python
 |  172 bytes | ▉     | [2016, Day 05](2016/05), Part 2, Python
 |  172 bytes | ▉     | [2024, Day 04](2024/04), Part 2, Python
+|  171 bytes | ▉     | [2022, Day 04](2022/04), Parts 1+2, x86 DOS Assembly (assembled)
 |  170 bytes | ▉     | [2017, Day 10](2017/10), Part 1, Python
 |  170 bytes | ▉     | [2022, Day 20](2022/20), Part 1, Python (order table)
 |  169 bytes | ▉     | [2022, Day 25](2022/25), Part 1, Python (with conversions)
@@ -1038,10 +1103,12 @@
 |  144 bytes | ▊     | [2020, Day 02](2020/02), Part 2, Python
 |  144 bytes | ▊     | [2020, Day 09](2020/09), Part 1, Python
 |  143 bytes | ▊     | [2016, Day 03](2016/03), Part 2, Python
+|  143 bytes | ▊     | [2017, Day 09](2017/09), Part 1, Python
 |  142 bytes | ▊     | [2015, Day 05](2015/05), Part 1, Python
 |  142 bytes | ▊     | [2016, Day 01](2016/01), Part 1, Python
 |  142 bytes | ▊     | [2016, Day 22](2016/22), Part 1, Python
 |  142 bytes | ▊     | [2020, Day 05](2020/05), Part 2, Python
+|  142 bytes | ▊     | [2022, Day 06](2022/06), Parts 1+2, x86 DOS Assembly (assembled)
 |  141 bytes | ▊     | [2015, Day 20](2015/20), Part 1, Python
 |  138 bytes | ▊     | [2021, Day 06](2021/06), Part 2, Python
 |  138 bytes | ▊     | [2024, Day 02](2024/02), Part 1, Python
@@ -1050,7 +1117,7 @@
 |  137 bytes | ▊     | [2020, Day 13](2020/13), Part 2, Python
 |  137 bytes | ▊     | [2021, Day 06](2021/06), Part 1, Python
 |  137 bytes | ▊     | [2022, Day 13](2022/13), Part 2, Python (shortcut, string-based)
-|  136 bytes | ▊     | [2017, Day 17](2017/17), Part 2, Python (full simulation with circular list)
+|  136 bytes | ▊     | [2017, Day 17](2017/17), Part 2, Python (full simulation with circular list) (estimated)
 |  136 bytes | ▊     | [2025, Day 05](2025/05), Part 1, Python
 |  135 bytes | ▊     | [2018, Day 02](2018/02), Part 2, Python
 |  135 bytes | ▊     | [2025, Day 09](2025/09), Part 1, Python
@@ -1096,6 +1163,7 @@
 |  112 bytes | ▋     | [2020, Day 15](2020/15), Part 1, Python
 |  110 bytes | ▋     | [2023, Day 15](2023/15), Part 1, Python
 |  109 bytes | ▋     | [2015, Day 03](2015/03), Part 1, Python
+|  109 bytes | ▋     | [2017, Day 09](2017/09), Part 2, Python
 |  106 bytes | ▋     | [2021, Day 02](2021/02), Part 1, Python (using complex numbers)
 |  106 bytes | ▋     | [2022, Day 21](2022/21), Part 1, Python (evil `exec` hackery)
 |  105 bytes | ▋     | [2021, Day 02](2021/02), Part 1, Python (using separate components)
@@ -1154,7 +1222,7 @@
 
 | Runtime |       | Day, Part, Solution
 |--------:|:------|:-------------------
-|   ~10 h | █████ | [2017, Day 17](2017/17), Part 2, Python (full simulation with circular list)
+|   ~10 h | █████ | [2017, Day 17](2017/17), Part 2, Python (full simulation with circular list) (estimated)
 |   ~40 m | ████  | [2021, Day 22](2021/22), Part 2, Python (naive approach with coordinate compression)
 |   ~20 m | ███▊  | [2021, Day 25](2021/25), Part 1, Python (sets)
 |   ~15 m | ███▋  | [2015, Day 24](2015/24), Part 1, Python (brute-force)
@@ -1173,8 +1241,11 @@
 |   ~30 s | ██▎   | [2022, Day 19](2022/19), Part 2, Python
 |   ~25 s | ██▎   | [2018, Day 11](2018/11), Part 2, Python (pre-summed matrix)
 |   ~25 s | ██▎   | [2024, Day 06](2024/06), Part 2, Python
+|   ~25 s | ██▎   | [2024, Day 06](2024/06), Parts 1+2, Python
 |   ~25 s | ██▎   | [2025, Day 09](2025/09), Part 2, Python
+|   ~20 s | ██▏   | [2016, Day 12](2016/12), Part 2, Python
 |   ~20 s | ██▏   | [2018, Day 14](2018/14), Part 2, Python
+|   ~20 s | ██▏   | [2018, Day 15](2018/15), Parts 1+2, Python
 |   ~20 s | ██▏   | [2022, Day 16](2022/16), Part 2, Python (BFS+DFS)
 |   ~20 s | ██▏   | [2022, Day 20](2022/20), Part 2, Python (nested loop)
 |   ~20 s | ██▏   | [2023, Day 12](2023/12), Part 1, Python (brute force)
@@ -1184,6 +1255,7 @@
 |   ~15 s | ██    | [2020, Day 23](2020/23), Part 2, Python
 |   ~15 s | ██    | [2021, Day 22](2021/22), Part 2, Python (cube-splitting approach)
 |   ~15 s | ██    | [2022, Day 23](2022/23), Part 2, Python
+|   ~15 s | ██    | [2022, Day 23](2022/23), Parts 1+2, Python
 |   ~15 s | ██    | [2024, Day 07](2024/07), Part 2, Python (naive)
 |   ~15 s | ██    | [2024, Day 09](2024/09), Part 2, Python (minimum size)
 |   ~15 s | ██    | [2024, Day 14](2024/14), Part 2, Python (Run of Adjacent Spots)
@@ -1222,6 +1294,7 @@
 |    ~5 s | █▋    | [2017, Day 24](2017/24), Part 1, Python
 |    ~5 s | █▋    | [2017, Day 24](2017/24), Part 2, Python
 |    ~5 s | █▋    | [2017, Day 25](2017/25), Part 1, Python
+|    ~5 s | █▋    | [2018, Day 24](2018/24), Parts 1+2, Python
 |    ~5 s | █▋    | [2019, Day 12](2019/12), Part 2, Python (derived from part 1 solution)
 |    ~5 s | █▋    | [2019, Day 16](2019/16), Part 1, Python (computing and "caching" the transform matrix first)
 |    ~5 s | █▋    | [2019, Day 19](2019/19), Part 2, Python (edge walking)
@@ -1242,10 +1315,12 @@
 |  ~3.5 s | █▌    | [2022, Day 11](2022/11), Part 2, Python
 |  ~3.5 s | █▌    | [2024, Day 07](2024/07), Part 2, Python (optimized)
 |  ~3.5 s | █▌    | [2024, Day 16](2024/16), Part 2, Python
+|  ~3.5 s | █▌    | [2024, Day 16](2024/16), Parts 1+2, Python
 |    ~3 s | █▍    | [2015, Day 17](2015/17), Part 1, Python
 |    ~3 s | █▍    | [2015, Day 17](2015/17), Part 2, Python
 |    ~3 s | █▍    | [2015, Day 20](2015/20), Part 1, Python
 |    ~3 s | █▍    | [2015, Day 25](2015/25), Part 1, Python
+|    ~3 s | █▍    | [2017, Day 21](2017/21), Parts 1+2, Python
 |    ~3 s | █▍    | [2018, Day 18](2018/18), Part 2, Python
 |    ~3 s | █▍    | [2018, Day 19](2018/19), Part 1, Python (plain simulation)
 |    ~3 s | █▍    | [2019, Day 13](2019/13), Part 2, Python
@@ -1264,8 +1339,10 @@
 |    ~2 s | █▎    | [2016, Day 14](2016/14), Part 1, Python
 |    ~2 s | █▎    | [2018, Day 05](2018/05), Part 2, Python (single-pass)
 |    ~2 s | █▎    | [2018, Day 06](2018/06), Part 1, Python
+|    ~2 s | █▎    | [2018, Day 17](2018/17), Parts 1+2, Python
 |    ~2 s | █▎    | [2020, Day 24](2020/24), Part 2, Python
 |    ~2 s | █▎    | [2021, Day 22](2021/22), Part 1, Python
+|    ~2 s | █▎    | [2022, Day 01](2022/01), Parts 1+2, x86 DOS Assembly (assembled)
 |    ~2 s | █▎    | [2022, Day 14](2022/14), Part 2, Python (complex numbers)
 |    ~2 s | █▎    | [2022, Day 20](2022/20), Part 1, Python (nested loop)
 |    ~2 s | █▎    | [2022, Day 20](2022/20), Part 2, Python (linked list)
@@ -1280,7 +1357,9 @@
 |  ~1.5 s | █▏    | [2022, Day 14](2022/14), Part 2, Python (coordinate tuples)
 |  ~1.5 s | █▏    | [2022, Day 15](2022/15), Part 2, Python (heuristics and boundary intersection)
 |  ~1.5 s | █▏    | [2022, Day 20](2022/20), Part 2, Python (order table)
+|  ~1.5 s | █▏    | [2022, Day 20](2022/20), Parts 1+2, Python (order table)
 |  ~1.5 s | █▏    | [2022, Day 24](2022/24), Part 2, Python
+|  ~1.5 s | █▏    | [2022, Day 24](2022/24), Parts 1+2, Python
 |  ~1.5 s | █▏    | [2023, Day 14](2023/14), Part 2, Python (complex numbers)
 |  ~1.5 s | █▏    | [2023, Day 17](2023/17), Part 1, Python
 |  ~1.5 s | █▏    | [2024, Day 14](2024/14), Part 2, Python (Unique Positions)
@@ -1322,9 +1401,11 @@
 | ~600 ms | ▊     | [2019, Day 24](2019/24), Part 2, Python
 | ~600 ms | ▊     | [2020, Day 01](2020/01), Part 2, Python
 | ~600 ms | ▊     | [2020, Day 23](2020/23), Part 2, C
+| ~600 ms | ▊     | [2022, Day 20](2022/20), Parts 1+2, C (linked list)
 | ~600 ms | ▊     | [2023, Day 21](2023/21), Part 2, Python (edge only)
 | ~600 ms | ▊     | [2024, Day 15](2024/15), Part 2, Python
 | ~600 ms | ▊     | [2025, Day 10](2025/10), Part 2, Python (using SciPy)
+| ~500 ms | ▊     | [2016, Day 12](2016/12), Part 1, Python
 | ~500 ms | ▊     | [2017, Day 14](2017/14), Part 1, Python
 | ~500 ms | ▊     | [2017, Day 14](2017/14), Part 2, Python
 | ~500 ms | ▊     | [2018, Day 09](2018/09), Part 1, Python (array)
@@ -1346,6 +1427,8 @@
 | ~350 ms | ▋     | [2017, Day 20](2017/20), Part 1, Python
 | ~350 ms | ▋     | [2017, Day 20](2017/20), Part 2, Python
 | ~350 ms | ▋     | [2018, Day 03](2018/03), Part 1, Python
+| ~350 ms | ▋     | [2018, Day 20](2018/20), Parts 1+2, Python (shortcut)
+| ~350 ms | ▋     | [2018, Day 20](2018/20), Parts 1+2, Python (correct)
 | ~350 ms | ▋     | [2019, Day 19](2019/19), Part 2, Python (fast search with slope estimation)
 | ~350 ms | ▋     | [2021, Day 18](2021/18), Part 1, Python
 | ~350 ms | ▋     | [2021, Day 25](2021/25), Part 1, Python (strings)
@@ -1359,8 +1442,10 @@
 | ~300 ms | ▌     | [2023, Day 10](2023/10), Part 2, Python (flood fill)
 | ~300 ms | ▌     | [2024, Day 04](2024/04), Part 1, Python
 | ~300 ms | ▌     | [2024, Day 05](2024/05), Part 2, Python
+| ~300 ms | ▌     | [2024, Day 05](2024/05), Parts 1+2, Python
 | ~300 ms | ▌     | [2024, Day 12](2024/12), Part 2, Python
 | ~300 ms | ▌     | [2025, Day 03](2025/03), Part 2, Python (DFS+memoization)
+| ~300 ms | ▌     | [2025, Day 03](2025/03), Parts 1+2, Python (DFS+memoization)
 | ~250 ms | ▌     | [2019, Day 17](2019/17), Part 1, Python
 | ~250 ms | ▌     | [2020, Day 09](2020/09), Part 2, Python
 | ~250 ms | ▌     | [2021, Day 05](2021/05), Part 2, Python
@@ -1370,7 +1455,8 @@
 | ~250 ms | ▌     | [2025, Day 03](2025/03), Part 1, Python (brute force)
 | ~200 ms | ▍     | [2016, Day 22](2016/22), Part 1, Python
 | ~200 ms | ▍     | [2017, Day 18](2017/18), Part 2, Python
-| ~200 ms | ▍     | [2018, Day 09](2018/09), Part 2, C (CDLL)
+| ~200 ms | ▍     | [2018, Day 09](2018/09), Part 2, C (CDLL) (including compilation)
+| ~200 ms | ▍     | [2022, Day 20](2022/20), Parts 1+2, C (order table)
 | ~200 ms | ▍     | [2024, Day 11](2024/11), Part 2, Python (type-and-frequency)
 | ~200 ms | ▍     | [2024, Day 11](2024/11), Part 2, Python (DFS + memoization)
 | ~150 ms | ▎     | [2015, Day 04](2015/04), Part 1, Python
@@ -1401,6 +1487,7 @@
 | ~150 ms | ▎     | [2023, Day 18](2023/18), Part 1, Python (BFS filling)
 | ~150 ms | ▎     | [2024, Day 05](2024/05), Part 1, Python
 | ~150 ms | ▎     | [2024, Day 15](2024/15), Part 1, Python
+| ~150 ms | ▎     | [2024, Day 22](2024/22), Parts 1+2, C
 | ~150 ms | ▎     | [2025, Day 01](2025/01), Part 2, Python
 | ~100 ms | ▏     | [2015, Day 09](2015/09), Part 1, Python
 | ~100 ms | ▏     | [2015, Day 09](2015/09), Part 2, Python
@@ -1408,6 +1495,7 @@
 | ~100 ms | ▏     | [2016, Day 19](2016/19), Part 2, C
 | ~100 ms | ▏     | [2017, Day 05](2017/05), Part 1, Python
 | ~100 ms | ▏     | [2017, Day 16](2017/16), Part 1, Python
+| ~100 ms | ▏     | [2018, Day 20](2018/20), Parts 1+2, Python (new)
 | ~100 ms | ▏     | [2019, Day 11](2019/11), Part 2, Python
 | ~100 ms | ▏     | [2019, Day 13](2019/13), Part 1, Python
 | ~100 ms | ▏     | [2019, Day 22](2019/22), Part 1, Python (full deck simulation)
@@ -1423,6 +1511,7 @@
 | <100 ms | ▏     | [2015, Day 03](2015/03), Part 2, Python
 | <100 ms | ▏     | [2015, Day 05](2015/05), Part 1, Python
 | <100 ms | ▏     | [2015, Day 05](2015/05), Part 2, Python
+| <100 ms | ▏     | [2015, Day 07](2015/07), Parts 1+2, Python
 | <100 ms | ▏     | [2015, Day 08](2015/08), Part 1, Python
 | <100 ms | ▏     | [2015, Day 08](2015/08), Part 2, Python
 | <100 ms | ▏     | [2015, Day 12](2015/12), Part 1, Python
@@ -1438,6 +1527,7 @@
 | <100 ms | ▏     | [2015, Day 21](2015/21), Part 2, Python
 | <100 ms | ▏     | [2015, Day 23](2015/23), Part 1, Python
 | <100 ms | ▏     | [2015, Day 23](2015/23), Part 2, Python
+| <100 ms | ▏     | [2015, Day 24](2015/24), Parts 1+2, Python (proper algorithm)
 | <100 ms | ▏     | [2016, Day 01](2016/01), Part 1, Python
 | <100 ms | ▏     | [2016, Day 01](2016/01), Part 2, Python
 | <100 ms | ▏     | [2016, Day 02](2016/02), Part 1, Python
@@ -1450,6 +1540,7 @@
 | <100 ms | ▏     | [2016, Day 06](2016/06), Part 2, Python
 | <100 ms | ▏     | [2016, Day 07](2016/07), Part 1, Python
 | <100 ms | ▏     | [2016, Day 07](2016/07), Part 2, Python
+| <100 ms | ▏     | [2016, Day 08](2016/08), Parts 1+2, Python
 | <100 ms | ▏     | [2016, Day 09](2016/09), Part 1, Python
 | <100 ms | ▏     | [2016, Day 09](2016/09), Part 2, Python
 | <100 ms | ▏     | [2016, Day 10](2016/10), Part 1, Python
@@ -1483,6 +1574,8 @@
 | <100 ms | ▏     | [2017, Day 07](2017/07), Part 2, Python
 | <100 ms | ▏     | [2017, Day 08](2017/08), Part 1, Python
 | <100 ms | ▏     | [2017, Day 08](2017/08), Part 2, Python
+| <100 ms | ▏     | [2017, Day 09](2017/09), Part 1, Python
+| <100 ms | ▏     | [2017, Day 09](2017/09), Part 2, Python
 | <100 ms | ▏     | [2017, Day 10](2017/10), Part 1, Python
 | <100 ms | ▏     | [2017, Day 10](2017/10), Part 2, Python
 | <100 ms | ▏     | [2017, Day 11](2017/11), Part 1, Python
@@ -1494,6 +1587,7 @@
 | <100 ms | ▏     | [2017, Day 18](2017/18), Part 1, Python
 | <100 ms | ▏     | [2017, Day 19](2017/19), Part 1, Python
 | <100 ms | ▏     | [2017, Day 19](2017/19), Part 2, Python
+| <100 ms | ▏     | [2017, Day 19](2017/19), Parts 1+2, Python
 | <100 ms | ▏     | [2017, Day 22](2017/22), Part 1, Python
 | <100 ms | ▏     | [2017, Day 23](2017/23), Part 1, Python
 | <100 ms | ▏     | [2018, Day 01](2018/01), Part 1, Python
@@ -1506,6 +1600,7 @@
 | <100 ms | ▏     | [2018, Day 07](2018/07), Part 2, Python
 | <100 ms | ▏     | [2018, Day 08](2018/08), Part 1, Python
 | <100 ms | ▏     | [2018, Day 08](2018/08), Part 2, Python
+| <100 ms | ▏     | [2018, Day 10](2018/10), Parts 1+2, Python
 | <100 ms | ▏     | [2018, Day 12](2018/12), Part 1, Python
 | <100 ms | ▏     | [2018, Day 12](2018/12), Part 2, Python
 | <100 ms | ▏     | [2018, Day 13](2018/13), Part 1, Python
@@ -1565,6 +1660,7 @@
 | <100 ms | ▏     | [2020, Day 18](2020/18), Part 2, Python (`eval` hack)
 | <100 ms | ▏     | [2020, Day 19](2020/19), Part 1, Python
 | <100 ms | ▏     | [2020, Day 20](2020/20), Part 1, Python
+| <100 ms | ▏     | [2020, Day 21](2020/21), Parts 1+2, Python
 | <100 ms | ▏     | [2020, Day 22](2020/22), Part 1, Python
 | <100 ms | ▏     | [2020, Day 23](2020/23), Part 1, Python
 | <100 ms | ▏     | [2020, Day 24](2020/24), Part 1, Python
@@ -1610,6 +1706,7 @@
 | <100 ms | ▏     | [2022, Day 05](2022/05), Part 2, Python
 | <100 ms | ▏     | [2022, Day 06](2022/06), Part 1, Python
 | <100 ms | ▏     | [2022, Day 06](2022/06), Part 2, Python
+| <100 ms | ▏     | [2022, Day 07](2022/07), Parts 1+2, Python
 | <100 ms | ▏     | [2022, Day 08](2022/08), Part 1, Python
 | <100 ms | ▏     | [2022, Day 08](2022/08), Part 2, Python
 | <100 ms | ▏     | [2022, Day 09](2022/09), Part 1, Python (coordinate tuples)
@@ -1618,6 +1715,7 @@
 | <100 ms | ▏     | [2022, Day 10](2022/10), Part 1, Python
 | <100 ms | ▏     | [2022, Day 10](2022/10), Part 2, Python
 | <100 ms | ▏     | [2022, Day 11](2022/11), Part 1, Python
+| <100 ms | ▏     | [2022, Day 12](2022/12), Parts 1+2, Python
 | <100 ms | ▏     | [2022, Day 13](2022/13), Part 1, Python
 | <100 ms | ▏     | [2022, Day 13](2022/13), Part 2, Python (with proper parsing and comparison)
 | <100 ms | ▏     | [2022, Day 13](2022/13), Part 2, Python (shortcut, list-based)
@@ -1630,7 +1728,9 @@
 | <100 ms | ▏     | [2022, Day 20](2022/20), Part 1, Python (order table)
 | <100 ms | ▏     | [2022, Day 21](2022/21), Part 1, Python
 | <100 ms | ▏     | [2022, Day 21](2022/21), Part 2, Python (equation inversion)
+| <100 ms | ▏     | [2022, Day 21](2022/21), Parts 1+2, Python (equation inversion)
 | <100 ms | ▏     | [2022, Day 21](2022/21), Part 2, Python (linear solver)
+| <100 ms | ▏     | [2022, Day 21](2022/21), Parts 1+2, Python (linear solver)
 | <100 ms | ▏     | [2022, Day 22](2022/22), Part 1, Python
 | <100 ms | ▏     | [2022, Day 22](2022/22), Part 2, Python (hard-coded portals)
 | <100 ms | ▏     | [2022, Day 25](2022/25), Part 1, Python (with conversions)
