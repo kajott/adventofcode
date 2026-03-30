@@ -1,5 +1,15 @@
 # [2017, Day 3: Spiral Memory](https://adventofcode.com/2017/day/3)
 
+The task describes an infinite 2D grid on which integers are instribed in a spiraling fashion, starting at 1 in the center, 2 to the right, 3 on top, and then continuing in a counter-clockwise spiral.
+
+The input is a (typically) 6-digit number, marking a certain spot on the grid.
+
+**Part 1** asks for the Manhattan distance between the marked number and the number 1 (center).
+
+The grid setup is changed for part 2. The grid is initialized with all zeros, except for a 1 in the center. Then, using the same spiraling order as initially described, cells are populated with nonzero numbers by adding up the numbers in their 3x3 neighborhood.
+
+**Part 2** asks for the first number that is written into the new grid that is larger than the input number.
+
 
 ## Solution Notes
 

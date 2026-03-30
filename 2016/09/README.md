@@ -1,5 +1,11 @@
 # [2016, Day 9: Explosives in Cyberspace](https://adventofcode.com/2016/day/9)
 
+The input consists of a single (typically) 8000-character string of random uppercase letters and several parenthesized "markers" in the form `(AxB)`, with `A` and `B` being decimal numbers. When a marker is encountered, it means that the following `A` characters are to be repeated `B` times.
+
+**Part 1** asks for the length of the string after expanding the markers in a naive way, i.e. if there are two markers immediately following each other, only the first marker is evaluated and the second marker is put into the output verbatim (but possibly repeated multiple times, due to the effects of the first marker).
+
+**Part 2** asks the same, but with recursive expansion of markers.
+
 
 ## Solution Notes
 

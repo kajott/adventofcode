@@ -1,5 +1,11 @@
 # [2018, Day 23: Experimental Emergency Teleportation](https://adventofcode.com/2018/day/23)
 
+The input consists of (typically) 1000 signed 8-digit 3D coordinates, each associated with an 8-digit radius (in Manhattan distance).
+
+**Part 1** asks for the highest number of points that are within the radius of any point.
+
+**Part 2** asks for the position which is within the radius of the most points.
+
 
 ## Solution Notes
 

@@ -1,5 +1,11 @@
 # [2016, Day 22: Grid Computing](https://adventofcode.com/2016/day/22)
 
+The input is a grid of (typically) 37x28 "nodes", each of which has a 2-to-3-digit capacity and fill level. The only valid operation on that grid is to move the entirety of a node's fill level into a neighbor in one of the four cardinal directions, provided it still has enough capacity left.
+
+**Part 1** asks how many pairs of nodes would be eligible for a move operation, disregarding the neighbor criterion (i.e. allowing moves along any distance across the grid).
+
+**Part 2** asks for the shortest sequence of move operations to get the contents of the upper-right node in the grid into the upper-left node.
+
 
 ## Solution Notes
 

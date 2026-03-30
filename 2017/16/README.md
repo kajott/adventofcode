@@ -1,5 +1,16 @@
 # [2017, Day 16: Permutation Promenade](https://adventofcode.com/2017/day/16)
 
+The input consists of (typically) 10,000 instructions how to manipulate a permutation of 16 elements `a`...`p`. These instructions can be:
+- move the N last elements to the front
+- swap two elements by their index
+- swap two elements by their value
+
+Initially, the list of items is ordered lexicographically.
+
+**Part 1** asks for the order after running all instructions once.
+
+**Part 2** asks for the order after running 1,000,000,000 repetitions of all instructions.
+
 
 ## Solution Notes
 

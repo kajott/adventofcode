@@ -1,5 +1,11 @@
 # [2017, Day 23: Coprocessor Conflagration](https://adventofcode.com/2017/day/23)
 
+The input consists of a (typically) 32-instruction program for a virtual machine with 8 signed integer registers (`a`...`h`, initially zero) and 4 instructions: load a register, update a register by subtraction or multiplication, and relative jump if a value is not zero. All source operands can either be registers or signed immediates.
+
+**Part 1** asks how many times the multiply instruction is executed when running the program normally.
+
+**Part 2** asks for the value the program would eventually leave in register `h` at termination if it's run with an initial value of `a` = 1.
+
 
 ## Solution Notes
 

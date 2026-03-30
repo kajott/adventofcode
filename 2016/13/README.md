@@ -1,5 +1,13 @@
 # [2016, Day 13: A Maze of Twisty Little Cubicles](https://adventofcode.com/2016/day/13)
 
+The task describes an infinite 2D grid of positive (x,y) coordinates. The player starts at position (1,1) and can move one unit in any of the four cardinal directions per time step.
+
+A cell can be entered only if `popcnt(x*x + 3*x + 2*x*y + y + y*y + c)` is even. The constant `c`, a (typically) 4-digit number, is the puzzle input.
+
+**Part 1** asks for the shortest path to reach position (31,39).
+
+**Part 2** asks how many distinct cells can be reached in up to 50 steps.
+
 
 ## Solution Notes
 

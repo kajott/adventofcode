@@ -1,5 +1,13 @@
 # [2018, Day 17: Reservoir Research](https://adventofcode.com/2018/day/17)
 
+The input describes (typically) 1500 vertical or horizontal lines in a 2D grid, with 3-to-4-digit values for the fixed X/Y position and the start and end of the line on the opposite axis. These lines form obstacles in the 2D space.
+
+The task revolves about simulating water that drops down from a fixed position into the grid. Water flows downward, but when it hits an obstacle, it will fill it row by row. A simulation of water pressure and Pascal's law is not required, i.e. if there's a basin with a barrier in the middle, only the half where water drips in is completely filled.
+
+**Part 1** asks how many cells of the grid contained water at least once if the simulation is run until the first water drops out below the grid.
+
+**Part 2** asks how many cells of the grid contain "resting" (not dripping) water at the end of the simulation as in part 1.
+
 
 ## Solution Notes
 

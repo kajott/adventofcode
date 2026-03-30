@@ -1,5 +1,11 @@
 # [2018, Day 20: A Regular Map](https://adventofcode.com/2018/day/20)
 
+The input consists of a (typically) 14000-character regular expression, consisting only of the letters `N`/`E`/`S`/`W` for the four cardinal directions and parenthesized groups (`(`...`)`) with potentially several options (`(A|B|C)`). Options can be empty. Groups can be nested. The input describes a maze.
+
+**Part 1** asks for the length of the shortest path to the farthest-away location in the maze.
+
+**Part 2** asks how many locations in the maze have a shortest path length of at least 1000.
+
 
 ## Solution Notes
 

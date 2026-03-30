@@ -1,5 +1,11 @@
 # [2016, Day 18: Like a Rogue](https://adventofcode.com/2016/day/18)
 
+The input consists of a (typically) 100-bit binary sequence.
+
+At each time step, each bit of the sequence is reconstructed based on the state of itself (B) and its two neighbors (A, C) before the update operation. It is set to `1` if and only if `ABC` are `110`, `011`, `100` or `001`. Neighbor tiles outside the sequence are assumed to be `0`.
+
+**Parts 1 and 2** ask for the cumulative number of `1` bits after 39 and 399999 iterations, respectively.
+
 
 ## Solution Notes
 

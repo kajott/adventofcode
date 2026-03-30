@@ -1,5 +1,11 @@
 # [2018, Day 10: The Stars Align](https://adventofcode.com/2018/day/10)
 
+The input consists of (typically) 350 signed 5-digit 2D coordinates and signed 1-digit 2D velocity vectors of moving objects on an infinite integer grid.
+
+**Part 1** asks for a "message" that appears on the grid after some amount of time.
+
+**Part 2** asks for the time step when this message appears.
+
 
 ## Solution Notes
 

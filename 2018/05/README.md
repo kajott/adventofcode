@@ -1,5 +1,13 @@
 # [2018, Day 5: Alchemical Reduction](https://adventofcode.com/2018/day/5)
 
+The input consists of a string of (typically) 50,000 mixed-case characters.
+
+The task describes a reduction scheme whereby each adjacent pair of the same letter, but opposite case is removed. This happens recursively, until no additional removals can be performed.
+
+**Part 1** asks for the length of the input string after performing all reductions.
+
+**Part 2** asks for the minimum possible length of the input string if all instance of one of the letters (regardless of case) are removed prior to reduction.
+
 
 ## Solution Notes
 

@@ -1,5 +1,13 @@
 # [2017, Day 19: A Series of Tubes](https://adventofcode.com/2017/day/19)
 
+The input consists of a (typically) 200x200 2D grid containing a single path, represented as ASCII art with the characters `-`, `|`, and `+` at any corner. The path self-intersects, but there are no junctions; when traversing an intersection, the direction is not changed.
+
+There are letters at several random positions on the path.
+
+**Part 1** asks for the order of the letters that are encountered while traversing the path.
+
+**Part 2** asks for the number of steps that are taken until the final letter is encountered.
+
 
 ## Solution Notes
 

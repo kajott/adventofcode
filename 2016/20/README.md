@@ -1,5 +1,11 @@
 # [2016, Day 20: Firewall Rules](https://adventofcode.com/2016/day/20)
 
+The input consists of (typically) 1000 ranges of numbers between 0 and 2<sup>32</sup>-1.
+
+**Part 1** asks for the lowest number that's not part of any of these ranges.
+
+**Part 2** asks how many numbers are not part of any of the ranges.
+
 
 ## Solution Notes
 

@@ -1,5 +1,9 @@
 # [2018, Day 12: Subterranean Sustainability](https://adventofcode.com/2018/day/12)
 
+The input consists of a (typically) 100-element 1D binary grid, and a set of rules mapping each of the 32 possible combinations of 5 binary elements to a binary output. The grid is supposed to be infinite, and initially filled with zeroes outside of the region specified by the input. The rules specify how the grid evolves with each time step, by looking up the 5-element neighborhood centered at each cell and resolving it into the specified state.
+
+**Parts 1 and 2** ask for the places where nonzero elements are found in the grid after 20 and 50,000,000,000 time steps, respectively.
+
 
 ## Solution Notes
 

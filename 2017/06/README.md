@@ -1,5 +1,13 @@
 # [2017, Day 6: Memory Reallocation](https://adventofcode.com/2017/day/6)
 
+The input consists of a list of 16 1-to-2-digit numbers.
+
+A "redistribution" operation is defined as finding the highest number N, setting it to zero, and incrementing the following N entries in the (cyclic) list by 1.
+
+**Part 1** asks how many consecutive redistribution operations have to be carried out until the list ends up in a state that was already encountered before.
+
+**Part 2** asks for the length of the cycle that has been detected in part 1.
+
 
 ## Solution Notes
 

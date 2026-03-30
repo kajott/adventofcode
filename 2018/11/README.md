@@ -1,5 +1,11 @@
 # [2018, Day 11: Chronal Charge](https://adventofcode.com/2018/day/11)
 
+The task describes a 300x300 grid where each cell has an associated "power" value of `floor(((x + 10) * y + c) * (x + 10) / 100) % 10 - 5`. The (typically) 4-digit constant value `c` is the input; the `x` and `y` coordinates start at 1.
+
+**Part 1** asks for the location of the 3x3 square with the highest sum of power values in the grid.
+
+**Part 2** asks for the location _and size_ of the (arbitrarily large) square with the highest sum of power values in the grid.
+
 
 ## Solution Notes
 

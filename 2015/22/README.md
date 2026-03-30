@@ -1,5 +1,22 @@
 # [2015, Day 22: Wizard Simulator 20XX](https://adventofcode.com/2015/day/22)
 
+The task describes a turn-based battle between two factions ("player" and "enemy"). Both factions have "hit points" (health); if this value reaches zero (or goes below it) during a turn, that faction has lost the battle automatically.
+
+On the enemy's turn, it deals a constant amount of damage to the player. The puzzle input consists of the enemy's (typically) 2-digit initial hit points and the single-digit damage.
+
+The player starts with 50 hit points. On the player's turn, they have to cast one of five possible magic spells, each of which cost some amount of "mana", of which there are initially 500:
+- **Magic Missile** does 4 damage to the enemy
+- **Drain** transfers 2 hit points from the enemy onto the player
+- **Shield** gives the player armor for the next 6 turns; the enemy's attack damage is decreased by 7 during that time
+- **Poison** deals an additional 3 damage to the enemy on each of the following 6 turns
+- **Recharge** gives the player 101 extra mana on each of the following 5 turns
+
+The Shield, Poison and Recharge spells can't be cast again while they are still running, but they can be re-cast in the same turn as they wear out.
+
+**Part 1** asks for the minimum amount of mana that can be spent on a battle that is won by the player.
+
+**Part 2** asks the same, but with an extra effect that causes the player to lose 1 hit point at the beginning of each of their turns.
+
 
 ## Solution Notes
 

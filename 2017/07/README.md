@@ -1,5 +1,15 @@
 # [2017, Day 7: Recursive Circus](https://adventofcode.com/2017/day/7)
 
+The input describes a directed graph with (typically) 1400 nodes, identified by random 6-letter names. Each node has a 2-to-6 digit weight and is connected to 0 to 7 other nodes.
+
+The puzzle description implicitly mentions that the graph is supposed to be a tree.
+
+**Part 1** asks for the root node of the tree.
+
+Part 2 describes that the weights are cumulative: Each node effectively has its own weight plus the weight of all its children. Furthermore, each node's children are supposed to have the same cumulative weights. One of the nodes, however, has a wrong weight that causes this condition to be violated.
+
+**Part 2** asks for the weight that the incorrect node would have to have in order to fulfill the condition again.
+
 
 ## Solution Notes
 

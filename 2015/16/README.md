@@ -1,5 +1,13 @@
 # [2015, Day 16: Aunt Sue](https://adventofcode.com/2015/day/16)
 
+The input consists of a list of 500 numbered objects, each with an inventory of three named items, each with some 1-to-2-digit quantity. Each object can contain additional additional items of other types, but only three of them are known quantities.
+
+The puzzle description contains a static list of sought-after quantities for all of the 10 possible item types.
+
+**Part 1** asks for the number of the object that matches the desired quantities.
+
+**Part 2** asks the same, but the matching rules are changed: For two specific item types, the relation is changed from "equals" to "greater than", and for two others, it's changed to "less than".
+
 
 ## Solution Notes
 

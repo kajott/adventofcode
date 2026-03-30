@@ -1,5 +1,11 @@
 # [2015, Day 7: Some Assembly Required](https://adventofcode.com/2015/day/7)
 
+The input consists of a description of (typically) 340 logical operations on 16-bit unsigned integers identified by random 1-to-2-letter varaible names. Each operation is either one of the binary operations `AND`, `OR`, `RSHIFT` and `LSHIFT`, or a unary `NOT`, or a constant number assignment.
+
+**Part 1** asks for the eventual value of variable `a`.
+
+**Part 2** asks the same, but with the variable `b` initialized to part 1's result instead of the original value from the input.
+
 
 ## Solution Notes
 

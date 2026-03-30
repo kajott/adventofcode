@@ -1,5 +1,9 @@
 # [2015, Day 9: All in a Single Night](https://adventofcode.com/2015/day/9)
 
+The input consists of a distance matrix between (typically) 8 different locations.
+
+**Parts 1 and 2** ask for the shortest and longest total distance that visits all locations, respectively.
+
 
 ## Solution Notes
 

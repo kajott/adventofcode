@@ -1,5 +1,13 @@
 # [2015, Day 25: Let It Snow](https://adventofcode.com/2015/day/25)
 
+The input consists of (typically) 4-digit 2D coordinates of a cell in an infinite 2D grid of numbers. Coordinates start at 1.
+
+Into this grid, numbers are written in a diagonal order: The first entry is at (1,1), the next two are at the diagonal starting below that, the next three are on the diagonal starting below the second number, the next four are on the diagonal starting below the fourth number, etc.
+
+The first number entered is 20151125. All following numbers are computed from their immediate predecessor using the formula `(n * 252533) % 33554393`.
+
+The task asks for the number that's written into the specified cell.
+
 
 ## Solution Notes
 

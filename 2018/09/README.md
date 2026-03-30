@@ -1,5 +1,17 @@
 # [2018, Day 9: Marble Mania](https://adventofcode.com/2018/day/9)
 
+The task describes operations on a circular list of numbers, starting at a single element numbered zero. This is also the "current" number initially. There are multiple "players" that operate on the list in turn.
+
+At each round, the next player adds a number to the list, with increasing values (first 1, then 2, then 3, etc.). The insertion point is _after_ the existing number that follows the current position. The newly-inserted number is then the current position for the next iteration.
+
+If the number to the added is a multiple of 23, a different operation is performed: Instead of adding a number, the number 7 indices _before_ the current position is removed, and the current position is set to the number following that. The number that was supposed to be added and the number that has been removed are added to the current player's "score".
+
+The puzzle input consists of the (typically) 3-digit number of players, and the (typically) 5-digit highest number that is to be added (i.e. the length of the "game").
+
+**Part 1** asks for the highest score of any player after running the game as described.
+
+**Part 2** asks the same, but for a game that's 100 times as long.
+
 
 ## Solution Notes
 

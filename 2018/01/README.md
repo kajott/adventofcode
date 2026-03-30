@@ -1,5 +1,11 @@
 # [2018, Day 1: Chronal Calibration](https://adventofcode.com/2018/day/1)
 
+The input consists of (typically) 1000 signed 1-to-3-digit numbers (and one 6-digit final number).
+
+**Part 1** asks for the sum of the numbers.
+
+**Part 2** asks for the first sum that appears twice when accumulating the numbers one after another with the input sequence looped infinitely.
+
 
 ## Solution Notes
 

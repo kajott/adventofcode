@@ -1,5 +1,13 @@
 # [2016, Day 10: Balance Bots](https://adventofcode.com/2016/day/10)
 
+The task describes a facility of multiple numbered "bots". Each bot can hold one numbered "chip". As soon as it receives a second chip, it sorts the two chips by number and sends the lower and higher chip to two different destinations, which can either be another bot or a numbered output slot.
+
+The input consists of the instructions for the (typically) 210 bots, plus (typically) 20 assignments which numbers are sent to which bots initially.
+
+**Part 1** asks for the number of the bot that processes a specific combination of two chips.
+
+**Part 2** asks for the product of the numbers put into ouputs 0, 1 and 2.
+
 
 ## Solution Notes
 

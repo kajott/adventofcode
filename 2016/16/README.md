@@ -1,5 +1,13 @@
 # [2016, Day 16: Dragon Checksum](https://adventofcode.com/2016/day/16)
 
+The input consists of a (typically) 17-digit binary string.
+
+On this string, an "expansion" operation is to be carried out multiple times. At each iteration, a single `0` is appended, followed by a reversed and bit-inverted copy of the original string. This entire operation is repeated until a defined number of digits has been created, or more. Extra bits are discarded after that.
+
+After that, a "checksum" operation is to be carried out multiple times. At each iteration, each pair of bits is reduced to a single bit; if the input bits, match, the result is `1`, and if they are different, it's `0`. This process is repeated until the length of the result is odd.
+
+**Parts 1 and 2** ask for the result of the operation for maximum capacities of 272 and 35,651,584 bits, respectively.
+
 
 ## Solution Notes
 

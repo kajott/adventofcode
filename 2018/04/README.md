@@ -1,5 +1,11 @@
 # [2018, Day 4: Repose Record](https://adventofcode.com/2018/day/4)
 
+The input consists of a (typically) 1100-line log noting when a "guard" (identified by a 4-digit number) begins their shift, falls asleep, or wakes up. For each event, there is a timestamp in `YYYY-mm-dd HH:MM` format. Shift changes always happen at midnight or a few minutes before, sleeping and waking times are always between midnight and 1 AM. Guards can have shifts at multiple, not necessarily consecutive, days.
+
+**Part 1** asks to identify the guard with the most minutes asleep, and the minute after midnight when they are most likely to be asleep, based on the log.
+
+**Part 2** asks to intenfity the guard who is most frequently asleep on the same minute, and the minute in question.
+
 
 ## Solution Notes
 

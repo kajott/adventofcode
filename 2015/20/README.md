@@ -1,5 +1,13 @@
 # [2015, Day 20: Infinite Elves and Infinite Houses](https://adventofcode.com/2015/day/20)
 
+The task describes a mapping from each natural number to some other natural number.
+
+All numbers' slots are initially set to some constant `N`; afterwards, every even number is incremented by `N` again, then every number which is divisible by 3 is incremented by `N` again, then every number divisible by 4, etc., ad infinitum.
+
+The puzzle input consists of a single (typically) 9-digit threshold value.
+
+**Parts 1 and 2** ask for the lowest number that's assigned a value of the specified threshold or above, for `N=10` and `N=11`, respectively.
+
 
 ## Solution Notes
 

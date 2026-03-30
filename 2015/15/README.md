@@ -1,5 +1,13 @@
 # [2015, Day 15: Science for Hungry People](https://adventofcode.com/2015/day/15)
 
+The input consists of a list of (typically) 4 "ingredients", each of which is assigned signed one-digit scores in 5 categories.
+
+The goal is to come up with a distribution of 100 items across the ingredients.
+
+**Part 1** asks to find the distribution that maximizes the product of four out of the five categories.
+
+**Part 2** asks the same, but with the additional constraint that the fifth category must match a certain fixed target value.
+
 
 ## Solution Notes
 

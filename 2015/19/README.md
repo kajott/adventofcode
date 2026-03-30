@@ -1,5 +1,11 @@
 # [2015, Day 19: Medicine for Rudolph](https://adventofcode.com/2015/day/19)
 
+The input consists of (typically) 40 expansions of some two-letter name (that looks superficially like a chemical element name) to a sequence of 2-6 other such names. In addition, there's a single long sequence of (typically) 280 such names.
+
+**Part 1** asks how many distict sequences can be produced by applying exactly one of the expansions on the long sequence.
+
+**Part 2** asks for the minimum amount of replacements required to construct the long sequence from a single element.
+
 
 ## Solution Notes
 

@@ -1,5 +1,11 @@
 # [2015, Day 14: Reindeer Olympics](https://adventofcode.com/2015/day/14)
 
+The input consists of a list of (typically) 9 contestants in a race, along with their sprint speed, how long they can keep that speed in a sprint, and how long they need to rest between sprints. A race lasts 2503 time units.
+
+**Part 1** asks for the distance that the winning contestant travelled at the end of the race.
+
+**Part 2** asks for the winning contestant's score, whereby 1 point is awarded for the leading contestant at each time step. If there are ties, multiple contestants are awarded points.
+
 
 ## Solution Notes
 

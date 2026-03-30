@@ -1,5 +1,23 @@
 # [2018, Day 24: Immune System Simulator 20XX](https://adventofcode.com/2018/day/24)
 
+This task revolves around a battle simulation between two factions.
+
+The input describes the properties of the (typically) 10 unit groups per faction. Each unit group comes with a 2-to-4-digit unit count, a 4-to-5-digit hit point number, a list of attack types against which the unit group is weak (i.e. receives double damage) or immune, and a description of the attack it can deal itself: the attack type, how much damage it deals, and an "initiative" number. There are (typically) 5 different types of attacks.
+
+Each round of the battle consists of two phases.
+
+In the first phase, each unit group selects a target for attack, based on how many damage it could deal. (There are several tie-breaking rules which are out of scope for this brief description.) A group can only be targeted by one other group; to resolve ambiguities, the order in which the targets are chosen is well defined.
+
+In the second phase, the planned attacks are carried out, in order of decreasing initiative. The hit points are not modified, only the unit counts are decreased.
+
+The battle ends when one of the factions lost all its units.
+
+**Part 1** asks for the total number of remaining units of the winning faction.
+
+For part 2, one of the factions is supposed to get a "boost", which is a number that's added to the attack damage of all of this faction's units.
+
+**Part 2** asks for the total number of remaining units of the boosted faction at the minimum boost that causes this faction to win.
+
 
 ## Solution Notes
 

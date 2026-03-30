@@ -1,5 +1,11 @@
 # [2016, Day 7: Internet Protocol Version 7](https://adventofcode.com/2016/day/7)
 
+The input consists of (typically) 2000 random 50-to-140-letter lowercase strings. Inside these strings, they may be any number of non-overlapping marked substrings enclosed in square brackets (`[]`).
+
+**Part 1** asks how many of the strings contain an "ABBA" pattern (with A and B being placeholders for any combination of distinct letters) in the non-marked parts.
+
+**Part 2** asks how many of the strings contain an "ABA" pattern in the non-marked parts **and** a corresponding "BAB" pattern (with the same letters) in the marked parts.
+
 
 ## Solution Notes
 

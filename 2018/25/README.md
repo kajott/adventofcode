@@ -1,5 +1,11 @@
 # [2018, Day 25: Four-Dimensional Adventure](https://adventofcode.com/2018/day/25)
 
+The input consits of (typically) 1400 signed single-digit 4D coordinates.
+
+From these points, clusters are formed; any pair of points with a Manhattan distance of at most 3 units form a cluster.
+
+The task asks how many clusters there are in the input.
+
 
 ## Solution Notes
 

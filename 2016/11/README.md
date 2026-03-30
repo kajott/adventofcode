@@ -1,5 +1,15 @@
 # [2016, Day 11: Radioisotope Thermoelectric Generators](https://adventofcode.com/2016/day/11)
 
+The input consists of an inventory description of a four-floor building. On each floor, (typically) 0 to 4 objects are located. Each object is characterized by some chemical **element** and a **type**, which can be either a _generator_ or a _microchip_.
+
+There is an elevator that can move one or two (but not zero) objects from one floor to the floor immediately above or below it.
+
+A microchip of element X **must not** be in the same room (i.e. floor or elevator) with a generator of _any_ other element, **unless** the generator for its own element is also present.
+
+**Part 1** asks for the minimum number of steps required to move all objects into the fourth floor.
+
+**Part 2** asks the same, but with four additional objects in the first floor, specifically a generator + microchip pair of two additional elements.
+
 
 ## Solution Notes
 

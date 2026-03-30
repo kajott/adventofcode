@@ -1,5 +1,16 @@
 # [2018, Day 18: Settlers of The North Pole](https://adventofcode.com/2018/day/18)
 
+The input consists of a (typically) 50x50 grid with each cell in one of three states: "open", "acre" or "lumberyard".
+
+With each time step, the grid evolves as follows:
+- "Open" turns into "tree" if there are at least 3 neighboring cells with trees.
+- "Tree" turns into "lumberyard" if there are at least 3 neighboring cells with lumberyards.
+- "Lumberyard" turns into "open" if there's not at least 1 tree *and* 1 lumberyard in the neighborhood.
+
+Neighbor cells are counted in all eight directions. The area outside the grid is (and stays) permanently "open".
+
+**Parts 1 and 2** ask for the number of trees and lumberyards after 10 and 1,000,000,000 time steps, respectively.
+
 
 ## Solution Notes
 

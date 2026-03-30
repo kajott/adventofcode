@@ -1,5 +1,16 @@
 # [2016, Day 23: Safe Cracking](https://adventofcode.com/2016/day/23)
 
+The input consists of a (typically) 26-instruction program for a virtual machine with 4 integer registers (`a`...`d`, all initialized to zero) and 5 instructions: `cpy x y` copies register or value `x` into register `y`, `inc x` and `dec x` increment or decrement a register, `jnz x y` increases the program counter by `y` (prior to incrementing) iff `x` is nonzero, and `tgl x` modifies ("toggles") the instruction at relative address `x` (which can be a register or an immediate).
+
+Toggling an instruction performs the following operations:
+- `inc` becomes `dec`
+- `dec` and `tgl` become inc
+- `jnz` becomes `cpy`, and vice-versa
+- toggling an instruction outside of the program area is a NOP
+- if toggling produces an invalid instruction (like a `cpy` with an immediate target argument), that instruction is executed as a NOP
+
+**Parts 1 and 2** ask for the value in register `a` after the program terminates, when initializing register `a` with values 7 and 12, respectively.
+
 
 ## Solution Notes
 

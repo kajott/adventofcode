@@ -1,5 +1,11 @@
 # [2017, Day 4: High-Entropy Passphrases](https://adventofcode.com/2017/day/4)
 
+The input consists of (typically) 512 lines containing (typically) 4 to 11 random 3-to-7-letter "words".
+
+**Part 1** asks how many lines do not contain any word twice.
+
+**Part 2** asks the same, but considers any anagrams of the same letters to be equal as well.
+
 
 ## Solution Notes
 

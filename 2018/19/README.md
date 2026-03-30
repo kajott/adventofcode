@@ -1,5 +1,13 @@
 # [2018, Day 19: Go With The Flow](https://adventofcode.com/2018/day/19)
 
+The task describes a virtual machine, an extension of the one used in [day 16](../16). It has 6 registers and 16 three-operand instructions. Most instructions come as pairs or tiples with one instruction reading both source operands from registers (`r`/`rr` suffixes), and others taking one of the source operands as an immediate argument (`i`/`ir`/`ri` suffixes). The instructions are addition (`addr`/`addi`), multiplication (`mulr`/`muli`), bitwise AND and OR (`banr`/`bani`/`borr`/`bori`), move / load immediate (`setr`/`seti`; ignores the second source operand), and testing for greater-than and equality (`gtrr`/`gtir`/`gtri`/`eqrr`/`eqir`/`eqri`). A line at the beginning of a program indicates which of the six registers contains the program counter; this register reads as the address of the current instruction, and if written, is causes the machine to jump to the instruction at the indicated address *plus 1*. The initial value of all registers is zero.
+
+The input consists of a (typically) 36-instruction program, with each instruction consisting of a mnemonic opcode and three numbers as operands.
+
+**Part 1** asks for the value of a specific register after execution of the program.
+
+**Part 2** asks the same, but with different initial register values, causing the program to run much longer.
+
 
 ## Solution Notes
 

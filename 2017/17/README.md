@@ -1,5 +1,13 @@
 # [2017, Day 17: Spinlock](https://adventofcode.com/2017/day/17)
 
+The task describes a circular list of numbers, starting at a single element of value zero, and a "current position".
+
+At each time step, a new number is inserted into the list: first 1, then 2, etc. Before insertion, the position is advanced by some (typically) 3-digit number (the input), then the number is inserted _after_ that position, and the current position is set to the newly-inserted number.
+
+**Part 1** asks for the number _after_ the current position when the number 2017 has been inserted.
+
+**Part 2** asks for the number after the number 0 when the number 50,000,000 has been inserted.
+
 
 ## Solution Notes
 

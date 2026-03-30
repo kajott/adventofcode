@@ -1,5 +1,13 @@
 # [2016, Day 19: An Elephant Named Joseph](https://adventofcode.com/2016/day/19)
 
+The task describes a circular list of numbers, counting from 1 to some (typically) 7-digit number. There is a "current" element, starting at number 1.
+
+At each time step, the element following the current one is removed from the list. The current element pointer is then advanced by one position.
+
+**Part 1** asks for the last remaining number.
+
+**Part 2** asks the same, but the removed element is not the immediately next one, but the one half-way across the circular list.
+
 
 ## Solution Notes
 

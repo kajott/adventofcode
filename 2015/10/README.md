@@ -1,5 +1,11 @@
 # [2015, Day 10: Elves Look, Elves Say](https://adventofcode.com/2015/day/10)
 
+The input consists of a string of (typically) 10 digits. Digits are usually low, between 1 and 3.
+
+The task is about the [look-and-say sequence](https://en.wikipedia.org/wiki/Look-and-say_sequence), i.e. a number like `311` is read as "one (`1`) `3`, two (`2`) `1`s" and thus transformed into the number `1321`.
+
+**Parts 1 and 2** asks for the _length_ of the resulting sequence after applaying the look-and-say transform 40 and 50 times, respectively.
+
 
 ## Solution Notes
 

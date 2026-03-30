@@ -1,5 +1,13 @@
 # [2015, Day 24: It Hangs in the Balance](https://adventofcode.com/2015/day/24)
 
+The input consists of (typically) 28 1-to-3-digit numbers in increasing order.
+
+The task is to distribute these numbers into three groups with equal sums. The number of items in the first group must be minimal; as a tie-breaking rule, the product of the numbers in the first group shall be minimal.
+
+**Part 1** asks for the product of numbers in the first group.
+
+**Part 2** asks the same, but for a division into _four_ groups with otherwise identical rules.
+
 
 ## Solution Notes
 

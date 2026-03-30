@@ -1,5 +1,11 @@
 # [2015, Day 12: JSAbacusFramework.io](https://adventofcode.com/2015/day/12)
 
+The input consists of a (typically) 28-kilobyte JSON document containing various arrays, objects, numbers and strings.
+
+**Part 1** asks for the sum of all number literals across the entire document.
+
+**Part 2** asks the same, but disregarding all objects (and their children) that have any property with a certain value.
+
 
 ## Solution Notes
 

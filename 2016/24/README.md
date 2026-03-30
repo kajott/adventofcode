@@ -1,5 +1,11 @@
 # [2016, Day 24: Air Duct Spelunking](https://adventofcode.com/2016/day/24)
 
+The input consists of a (typically) 180x40-cell maze with 8 marked points, one of which is the starting position.
+
+**Part 1** asks for the lowest possible step count to visit all marked points in any order.
+
+**Part 2** asks the same, but with the restriction that the starting position shall be reached again at the end.
+
 
 ## Solution Notes
 

@@ -1,5 +1,9 @@
 # [2016, Day 6: Signals and Noise](https://adventofcode.com/2016/day/6)
 
+The input consists of (typically) 550 random 8-letter lowercase strings.
+
+**Parts 1 and 2** asks for a combined 8-letter string derived by majority and minority vote, respectively, on each of the columns in the input.
+
 
 ## Solution Notes
 

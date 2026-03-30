@@ -1,5 +1,11 @@
 # [2016, Day 12: Leonardo's Monorail](https://adventofcode.com/2016/day/12)
 
+The input consists of a (typically) 23-instruction program for a virtual machine with 4 integer registers (`a`...`d`, all initialized to zero) and 4 instructions: `cpy x y` copies register or value `x` into register `y`, `inc x` and `dec x` increment or decrement a register, and `jnz x y` increases the program counter by `y` (prior to incrementing) iff `x` is nonzero.
+
+**Part 1** asks for the value of register `a` after running the program.
+
+**Part 2** asks the same, but initializing register `c` to 1 instead of 0.
+
 
 ## Solution Notes
 
