@@ -15,7 +15,10 @@ I initially went for the second way, but had an extremely inefficient recursive 
 
 I participated in the "advent of golf" contest too; the version I submitted there is even slightly shorter than my normal version, but it doesn't use my usual `input.txt` file and expects the input to end in exactly one Unix newline, so I'm not using this for my standard repository here.
 
+Many years later, I found a much simpler solution to the problem that's also much faster.
+
 Both parts are combined here, because part 2 is just an additional line at the end.
 
 * Parts 1+2, Python (shortcut): 368 bytes, ~350 ms
 * Parts 1+2, Python (correct): 423 bytes, ~350 ms
+* Parts 1+2, Python (new): 247 bytes, ~100 ms
