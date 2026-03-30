@@ -862,6 +862,8 @@ if __name__ == "__main__":
                         help="don't trace execution")
     parser.add_argument("--vn", metavar="NOUN,VERB",
                         help="initial values of memory locations 1 and 2")
+    parser.add_argument("-t", "--terminal", action='store_true',
+                        help="start an ASCII terminal session")
     args = parser.parse_args()
 
     g_DefaultTracing = bool(args.verbose)
@@ -875,6 +877,11 @@ if __name__ == "__main__":
                 fn()
         if not ok:
             parser.error("no matching puzzle")
+    elif args.terminal:
+        try:
+            Machine().ascii_terminal()
+        except KeyboardInterrupt:
+            print("<aborted>")
     else:
         m = Machine(
             inputs = map(int, args.inputs.replace(',', ' ').split()) if args.inputs else [],
