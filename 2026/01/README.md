@@ -13,6 +13,6 @@ and even rolling a custom implementation isn't totally out of the question,
 albeit it's roughly 15% longer.
 
 * Part 1, Python (`collections.Counter`): 110 bytes, <100 ms
-* Part 2, Python (`collections.Counter`): 114 bytes, <100 ms
+* Part 2, Python (`collections.Counter`): 112 bytes, <100 ms
 * Part 1, Python (manual histogramming):  127 bytes, <100 ms
 * Part 2, Python (manual histogramming):  127 bytes, <100 ms
