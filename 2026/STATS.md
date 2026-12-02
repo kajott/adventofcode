@@ -1,0 +1,42 @@
+# Solution Statistics for 2026
+<!-- automatically generated file, do not edit! -->
+**Table of Contents:**
+- [All Solutions](#all-solutions)
+- [Solutions by Size](#solutions-by-size)
+- [Solutions by Runtime](#solutions-by-runtime)
+
+
+## All Solutions
+
+|       Size |       | Runtime |       | Year, Day, Part, Solution
+|-----------:|:------|--------:|:------|:-------------------------
+|  110 bytes | ████▍ | <100 ms | ▏     | [Day 01](01), Part 1, Python (`collections.Counter`)
+|  112 bytes | ████▍ | <100 ms | ▏     | [Day 01](01), Part 2, Python (`collections.Counter`)
+|  127 bytes | █████ | <100 ms | ▏     | [Day 01](01), Part 1, Python (manual histogramming)
+|  127 bytes | █████ | <100 ms | ▏     | [Day 01](01), Part 2, Python (manual histogramming)
+|   97 bytes | ███▉  | <100 ms | ▏     | [Day 02](02), Part 1, Python
+|  119 bytes | ████▊ | <100 ms | ▏     | [Day 02](02), Part 2, Python
+
+
+## Solutions by Size
+
+|       Size |       | Year, Day, Part, Solution
+|-----------:|:------|:-------------------------
+|  127 bytes | █████ | [Day 01](01), Part 1, Python (manual histogramming)
+|  127 bytes | █████ | [Day 01](01), Part 2, Python (manual histogramming)
+|  119 bytes | ████▊ | [Day 02](02), Part 2, Python
+|  112 bytes | ████▍ | [Day 01](01), Part 2, Python (`collections.Counter`)
+|  110 bytes | ████▍ | [Day 01](01), Part 1, Python (`collections.Counter`)
+|   97 bytes | ███▉  | [Day 02](02), Part 1, Python
+
+
+## Solutions by Runtime
+
+| Runtime |       | Year, Day, Part, Solution
+|--------:|:------|:-------------------------
+| <100 ms | ▏     | [Day 01](01), Part 1, Python (`collections.Counter`)
+| <100 ms | ▏     | [Day 01](01), Part 2, Python (`collections.Counter`)
+| <100 ms | ▏     | [Day 01](01), Part 1, Python (manual histogramming)
+| <100 ms | ▏     | [Day 01](01), Part 2, Python (manual histogramming)
+| <100 ms | ▏     | [Day 02](02), Part 1, Python
+| <100 ms | ▏     | [Day 02](02), Part 2, Python

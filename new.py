@@ -37,7 +37,8 @@ for l in open("input2.txt"):
 ## Solution Notes
 
 """),
-
+    "TASK.md",
+    "input.txt",
     "input2.txt",
 ]
 

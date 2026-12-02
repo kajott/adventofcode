@@ -59,7 +59,7 @@ class Entry:
 def make_bar(value, vmin, vmax, log=False):
     if log:
         value, vmin, vmax = map(math.log, (value, vmin, vmax))
-    rel = round((value - vmin) / (vmax - vmin) * (BarWidth * 8 - 1) + 1)
+    rel = round((value - vmin) / max(vmax - vmin, 1e-9) * (BarWidth * 8 - 1) + 1)
     return " | " + ''.join((' ' if (rel <= c) else chr(0x2590 - min(rel - c, 8))) for c in range(0, BarWidth*8, 8)) + " "
 
 

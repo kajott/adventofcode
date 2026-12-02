@@ -608,6 +608,12 @@
 |  208 bytes | █     | <100 ms | ▏     | [2025, Day 11](2025/11), Part 2, Python (tagging)
 |  247 bytes | █▎    | <100 ms | ▏     | [2025, Day 11](2025/11), Part 2, Python (partial paths)
 |  198 bytes | █     | <100 ms | ▏     | [2025, Day 12](2025/12), Part 1, Python
+|  110 bytes | ▋     | <100 ms | ▏     | [2026, Day 01](2026/01), Part 1, Python (`collections.Counter`)
+|  112 bytes | ▋     | <100 ms | ▏     | [2026, Day 01](2026/01), Part 2, Python (`collections.Counter`)
+|  127 bytes | ▋     | <100 ms | ▏     | [2026, Day 01](2026/01), Part 1, Python (manual histogramming)
+|  127 bytes | ▋     | <100 ms | ▏     | [2026, Day 01](2026/01), Part 2, Python (manual histogramming)
+|   97 bytes | ▌     | <100 ms | ▏     | [2026, Day 02](2026/02), Part 1, Python
+|  119 bytes | ▋     | <100 ms | ▏     | [2026, Day 02](2026/02), Part 2, Python
 
 
 ## Solutions by Size
@@ -1135,6 +1141,8 @@
 |  128 bytes | ▋     | [2022, Day 03](2022/03), Part 2, Python
 |  127 bytes | ▋     | [2016, Day 20](2016/20), Part 1, Python
 |  127 bytes | ▋     | [2022, Day 10](2022/10), Part 1, Python
+|  127 bytes | ▋     | [2026, Day 01](2026/01), Part 1, Python (manual histogramming)
+|  127 bytes | ▋     | [2026, Day 01](2026/01), Part 2, Python (manual histogramming)
 |  125 bytes | ▋     | [2024, Day 19](2024/19), Part 1, Python
 |  124 bytes | ▋     | [2016, Day 15](2016/15), Part 1, Python
 |  123 bytes | ▋     | [2016, Day 05](2016/05), Part 1, Python
@@ -1145,6 +1153,7 @@
 |  121 bytes | ▋     | [2019, Day 04](2019/04), Part 1, Python
 |  120 bytes | ▋     | [2021, Day 03](2021/03), Part 1, Python
 |  120 bytes | ▋     | [2024, Day 22](2024/22), Part 1, Python
+|  119 bytes | ▋     | [2026, Day 02](2026/02), Part 2, Python
 |  118 bytes | ▋     | [2018, Day 01](2018/01), Part 2, Python
 |  118 bytes | ▋     | [2020, Day 13](2020/13), Part 1, Python
 |  118 bytes | ▋     | [2021, Day 08](2021/08), Part 1, Python
@@ -1161,7 +1170,9 @@
 |  112 bytes | ▋     | [2015, Day 17](2015/17), Part 1, Python
 |  112 bytes | ▋     | [2017, Day 05](2017/05), Part 2, Python
 |  112 bytes | ▋     | [2020, Day 15](2020/15), Part 1, Python
+|  112 bytes | ▋     | [2026, Day 01](2026/01), Part 2, Python (`collections.Counter`)
 |  110 bytes | ▋     | [2023, Day 15](2023/15), Part 1, Python
+|  110 bytes | ▋     | [2026, Day 01](2026/01), Part 1, Python (`collections.Counter`)
 |  109 bytes | ▋     | [2015, Day 03](2015/03), Part 1, Python
 |  109 bytes | ▋     | [2017, Day 09](2017/09), Part 2, Python
 |  106 bytes | ▋     | [2021, Day 02](2021/02), Part 1, Python (using complex numbers)
@@ -1182,6 +1193,7 @@
 |   99 bytes | ▌     | [2020, Day 05](2020/05), Part 1, Python
 |   99 bytes | ▌     | [2023, Day 06](2023/06), Part 2, Python (brute force)
 |   98 bytes | ▌     | [2020, Day 01](2020/01), Part 2, Python
+|   97 bytes | ▌     | [2026, Day 02](2026/02), Part 1, Python
 |   95 bytes | ▌     | [2015, Day 02](2015/02), Part 2, Python
 |   95 bytes | ▌     | [2022, Day 01](2022/01), Part 2, Python
 |   93 bytes | ▌     | [2017, Day 01](2017/01), Part 1, Python
@@ -1820,3 +1832,9 @@
 | <100 ms | ▏     | [2025, Day 11](2025/11), Part 2, Python (tagging)
 | <100 ms | ▏     | [2025, Day 11](2025/11), Part 2, Python (partial paths)
 | <100 ms | ▏     | [2025, Day 12](2025/12), Part 1, Python
+| <100 ms | ▏     | [2026, Day 01](2026/01), Part 1, Python (`collections.Counter`)
+| <100 ms | ▏     | [2026, Day 01](2026/01), Part 2, Python (`collections.Counter`)
+| <100 ms | ▏     | [2026, Day 01](2026/01), Part 1, Python (manual histogramming)
+| <100 ms | ▏     | [2026, Day 01](2026/01), Part 2, Python (manual histogramming)
+| <100 ms | ▏     | [2026, Day 02](2026/02), Part 1, Python
+| <100 ms | ▏     | [2026, Day 02](2026/02), Part 2, Python

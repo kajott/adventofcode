@@ -3,3 +3,4 @@
 | Day      | Fun   | Difficulty | Task Description
 | -------: | :---: | :--------: | :---------------
 |  [1](01) | ★★★☆☆ | ★☆☆☆☆      | histogram evaluation
+|  [2](02) | ★★★☆☆ | ★☆☆☆☆      | modular arithmetic and summation
