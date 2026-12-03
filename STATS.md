@@ -614,6 +614,9 @@
 |  127 bytes | ▋     | <100 ms | ▏     | [2026, Day 01](2026/01), Part 2, Python (manual histogramming)
 |   97 bytes | ▌     | <100 ms | ▏     | [2026, Day 02](2026/02), Part 1, Python
 |  119 bytes | ▋     | <100 ms | ▏     | [2026, Day 02](2026/02), Part 2, Python
+|  182 bytes | ▉     | <100 ms | ▏     | [2026, Day 03](2026/03), Part 1, Python (list of sets)
+|  161 bytes | ▉     | ~250 ms | ▌     | [2026, Day 03](2026/03), Part 1, Python (set of complex numbers)
+|  153 bytes | ▊     | ~500 ms | ▊     | [2026, Day 03](2026/03), Part 2, Python (set of complex numbers)
 
 
 ## Solutions by Size
@@ -1034,6 +1037,7 @@
 |  183 bytes | ▉     | [2022, Day 02](2022/02), Parts 1+2, x86 DOS Assembly (assembled)
 |  182 bytes | ▉     | [2024, Day 07](2024/07), Part 2, Python (naive)
 |  182 bytes | ▉     | [2024, Day 13](2024/13), Part 1, Python
+|  182 bytes | ▉     | [2026, Day 03](2026/03), Part 1, Python (list of sets)
 |  181 bytes | ▉     | [2016, Day 22](2016/22), Part 2, Python
 |  181 bytes | ▉     | [2018, Day 05](2018/05), Part 1, Python (multi-pass)
 |  181 bytes | ▉     | [2021, Day 03](2021/03), Part 2, Python
@@ -1074,6 +1078,7 @@
 |  163 bytes | ▉     | [2018, Day 08](2018/08), Part 1, Python
 |  162 bytes | ▉     | [2025, Day 07](2025/07), Part 2, Python (dictionary)
 |  161 bytes | ▉     | [2016, Day 02](2016/02), Part 1, Python
+|  161 bytes | ▉     | [2026, Day 03](2026/03), Part 1, Python (set of complex numbers)
 |  160 bytes | ▉     | [2020, Day 04](2020/04), Part 1, Python
 |  159 bytes | ▊     | [2017, Day 12](2017/12), Part 1, Python
 |  158 bytes | ▊     | [2018, Day 14](2018/14), Part 1, Python
@@ -1086,6 +1091,7 @@
 |  154 bytes | ▊     | [2023, Day 09](2023/09), Part 1, Python
 |  153 bytes | ▊     | [2022, Day 18](2022/18), Part 1, Python
 |  153 bytes | ▊     | [2025, Day 02](2025/02), Part 2, Python (regular expressions)
+|  153 bytes | ▊     | [2026, Day 03](2026/03), Part 2, Python (set of complex numbers)
 |  152 bytes | ▊     | [2025, Day 02](2025/02), Part 1, Python
 |  152 bytes | ▊     | [2025, Day 05](2025/05), Part 2, Python
 |  151 bytes | ▊     | [2016, Day 04](2016/04), Part 2, Python
@@ -1430,6 +1436,7 @@
 | ~500 ms | ▊     | [2022, Day 24](2022/24), Part 1, Python
 | ~500 ms | ▊     | [2023, Day 14](2023/14), Part 2, Python (string processing)
 | ~500 ms | ▊     | [2024, Day 12](2024/12), Part 1, Python
+| ~500 ms | ▊     | [2026, Day 03](2026/03), Part 2, Python (set of complex numbers)
 | ~400 ms | ▋     | [2018, Day 14](2018/14), Part 1, Python
 | ~400 ms | ▋     | [2021, Day 07](2021/07), Part 2, Python
 | ~400 ms | ▋     | [2023, Day 03](2023/03), Part 2, Python (list of spans)
@@ -1465,6 +1472,7 @@
 | ~250 ms | ▌     | [2024, Day 07](2024/07), Part 1, Python
 | ~250 ms | ▌     | [2024, Day 25](2024/25), Part 1, Python
 | ~250 ms | ▌     | [2025, Day 03](2025/03), Part 1, Python (brute force)
+| ~250 ms | ▌     | [2026, Day 03](2026/03), Part 1, Python (set of complex numbers)
 | ~200 ms | ▍     | [2016, Day 22](2016/22), Part 1, Python
 | ~200 ms | ▍     | [2017, Day 18](2017/18), Part 2, Python
 | ~200 ms | ▍     | [2018, Day 09](2018/09), Part 2, C (CDLL) (including compilation)
@@ -1838,3 +1846,4 @@
 | <100 ms | ▏     | [2026, Day 01](2026/01), Part 2, Python (manual histogramming)
 | <100 ms | ▏     | [2026, Day 02](2026/02), Part 1, Python
 | <100 ms | ▏     | [2026, Day 02](2026/02), Part 2, Python
+| <100 ms | ▏     | [2026, Day 03](2026/03), Part 1, Python (list of sets)

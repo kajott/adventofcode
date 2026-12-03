@@ -4,3 +4,4 @@
 | -------: | :---: | :--------: | :---------------
 |  [1](01) | ★★★☆☆ | ★☆☆☆☆      | histogram evaluation
 |  [2](02) | ★★★☆☆ | ★☆☆☆☆      | modular arithmetic and summation
+|  [3](03) | ★★★★☆ | ★★☆☆☆      | find squares in a map
