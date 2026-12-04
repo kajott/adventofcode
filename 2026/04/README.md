@@ -13,7 +13,11 @@ The goal is to find the minimum length of a pattern that, when repeated infinite
 
 It's relatively simple once you get the hang of it: Brute-force assume ever-increasing lengths and check if the letter constraints fit a pattern of that length without collisions.
 
-The part 2 solution is very slow and can be sped up more than tenfold by putting a strategic `if f:break` into the penultimate line. However, that would cost another 12 bytes at least, and the runtime is still somewhat acceptable as-is, so I went without it.
+My initial solution was based on entering the given characters into a dictionary and checking for collisions. That worked fine, albeit is was quite slow in part 2, if only because I wasn't willing to spend 12 bytes for an `if f:break` that would speed up things more than tenfold.
 
-* Part 1, Python: 149 bytes, <100 ms
-* Part 2, Python: 150 bytes, ~5 s
+Later, I became aware of an alternate approach that's even faster and much more compact too: If there's a valid sequence of length _L_, every _L_'th character in the string must be either identical or a question mark. This is very easy to write down using Python's slice syntax and sets.
+
+* Part 1, Python (dictionary collision): 149 bytes, <100 ms
+* Part 2, Python (dictionary collision): 150 bytes, ~5 s
+* Part 1, Python (slices and sets): 113 bytes, <100 ms
+* Part 2, Python (slices and sets): 114 bytes, <100 ms
