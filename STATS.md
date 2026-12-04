@@ -617,6 +617,8 @@
 |  182 bytes | ▉     | <100 ms | ▏     | [2026, Day 03](2026/03), Part 1, Python (list of sets)
 |  161 bytes | ▉     | ~250 ms | ▌     | [2026, Day 03](2026/03), Part 1, Python (set of complex numbers)
 |  153 bytes | ▊     | ~500 ms | ▊     | [2026, Day 03](2026/03), Part 2, Python (set of complex numbers)
+|  149 bytes | ▊     | <100 ms | ▏     | [2026, Day 04](2026/04), Part 1, Python
+|  150 bytes | ▊     |    ~5 s | █▋    | [2026, Day 04](2026/04), Part 2, Python
 
 
 ## Solutions by Size
@@ -1100,10 +1102,12 @@
 |  150 bytes | ▊     | [2016, Day 18](2016/18), Part 2, Python
 |  150 bytes | ▊     | [2018, Day 23](2018/23), Part 1, Python
 |  150 bytes | ▊     | [2025, Day 02](2025/02), Part 2, Python (string maninpulation)
+|  150 bytes | ▊     | [2026, Day 04](2026/04), Part 2, Python
 |  149 bytes | ▊     | [2017, Day 13](2017/13), Part 1, Python
 |  149 bytes | ▊     | [2017, Day 23](2017/23), Part 2, Python
 |  149 bytes | ▊     | [2019, Day 02](2019/02), Part 1, Python
 |  149 bytes | ▊     | [2024, Day 03](2024/03), Part 2, Python
+|  149 bytes | ▊     | [2026, Day 04](2026/04), Part 1, Python
 |  148 bytes | ▊     | [2015, Day 20](2015/20), Part 2, Python
 |  148 bytes | ▊     | [2024, Day 07](2024/07), Part 1, Python
 |  147 bytes | ▊     | [2016, Day 07](2016/07), Part 1, Python
@@ -1320,6 +1324,7 @@
 |    ~5 s | █▋    | [2023, Day 06](2023/06), Part 2, Python (brute force)
 |    ~5 s | █▋    | [2023, Day 17](2023/17), Part 2, Python
 |    ~5 s | █▋    | [2023, Day 25](2023/25), Part 1, Python
+|    ~5 s | █▋    | [2026, Day 04](2026/04), Part 2, Python
 |    ~4 s | █▌    | [2015, Day 20](2015/20), Part 2, Python
 |    ~4 s | █▌    | [2018, Day 05](2018/05), Part 1, Python (multi-pass)
 |    ~4 s | █▌    | [2018, Day 22](2018/22), Part 2, Python (optimized)
@@ -1847,3 +1852,4 @@
 | <100 ms | ▏     | [2026, Day 02](2026/02), Part 1, Python
 | <100 ms | ▏     | [2026, Day 02](2026/02), Part 2, Python
 | <100 ms | ▏     | [2026, Day 03](2026/03), Part 1, Python (list of sets)
+| <100 ms | ▏     | [2026, Day 04](2026/04), Part 1, Python

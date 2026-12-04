@@ -17,8 +17,10 @@
 |   97 bytes | ██▊   | <100 ms | ▏     | [Day 02](02), Part 1, Python
 |  119 bytes | ███▎  | <100 ms | ▏     | [Day 02](02), Part 2, Python
 |  182 bytes | █████ | <100 ms | ▏     | [Day 03](03), Part 1, Python (list of sets)
-|  161 bytes | ████▌ | ~250 ms | ██▉   | [Day 03](03), Part 1, Python (set of complex numbers)
-|  153 bytes | ████▎ | ~500 ms | █████ | [Day 03](03), Part 2, Python (set of complex numbers)
+|  161 bytes | ████▌ | ~250 ms | █▎    | [Day 03](03), Part 1, Python (set of complex numbers)
+|  153 bytes | ████▎ | ~500 ms | ██▏   | [Day 03](03), Part 2, Python (set of complex numbers)
+|  149 bytes | ████▏ | <100 ms | ▏     | [Day 04](04), Part 1, Python
+|  150 bytes | ████▏ |    ~5 s | █████ | [Day 04](04), Part 2, Python
 
 
 ## Solutions by Size
@@ -28,6 +30,8 @@
 |  182 bytes | █████ | [Day 03](03), Part 1, Python (list of sets)
 |  161 bytes | ████▌ | [Day 03](03), Part 1, Python (set of complex numbers)
 |  153 bytes | ████▎ | [Day 03](03), Part 2, Python (set of complex numbers)
+|  150 bytes | ████▏ | [Day 04](04), Part 2, Python
+|  149 bytes | ████▏ | [Day 04](04), Part 1, Python
 |  127 bytes | ███▌  | [Day 01](01), Part 1, Python (manual histogramming)
 |  127 bytes | ███▌  | [Day 01](01), Part 2, Python (manual histogramming)
 |  119 bytes | ███▎  | [Day 02](02), Part 2, Python
@@ -40,8 +44,9 @@
 
 | Runtime |       | Year, Day, Part, Solution
 |--------:|:------|:-------------------------
-| ~500 ms | █████ | [Day 03](03), Part 2, Python (set of complex numbers)
-| ~250 ms | ██▉   | [Day 03](03), Part 1, Python (set of complex numbers)
+|    ~5 s | █████ | [Day 04](04), Part 2, Python
+| ~500 ms | ██▏   | [Day 03](03), Part 2, Python (set of complex numbers)
+| ~250 ms | █▎    | [Day 03](03), Part 1, Python (set of complex numbers)
 | <100 ms | ▏     | [Day 01](01), Part 1, Python (`collections.Counter`)
 | <100 ms | ▏     | [Day 01](01), Part 2, Python (`collections.Counter`)
 | <100 ms | ▏     | [Day 01](01), Part 1, Python (manual histogramming)
@@ -49,3 +54,4 @@
 | <100 ms | ▏     | [Day 02](02), Part 1, Python
 | <100 ms | ▏     | [Day 02](02), Part 2, Python
 | <100 ms | ▏     | [Day 03](03), Part 1, Python (list of sets)
+| <100 ms | ▏     | [Day 04](04), Part 1, Python
