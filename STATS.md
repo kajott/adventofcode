@@ -621,6 +621,9 @@
 |  150 bytes | ▊     |    ~5 s | █▋    | [2026, Day 04](2026/04), Part 2, Python (dictionary collision)
 |  113 bytes | ▋     | <100 ms | ▏     | [2026, Day 04](2026/04), Part 1, Python (slices and sets)
 |  114 bytes | ▋     | <100 ms | ▏     | [2026, Day 04](2026/04), Part 2, Python (slices and sets)
+|  463 bytes | ██▏   | <100 ms | ▏     | [2026, Day 05](2026/05), Part 1, Python
+|  480 bytes | ██▎   | <100 ms | ▏     | [2026, Day 05](2026/05), Part 2, Python
+|  537 bytes | ██▌   | <100 ms | ▏     | [2026, Day 05](2026/05), Parts 1+2, Python
 
 
 ## Solutions by Size
@@ -676,6 +679,7 @@
 |  547 bytes | ██▌   | [2015, Day 22](2015/22), Part 2, Python
 |  546 bytes | ██▌   | [2019, Day 17](2019/17), Part 1, Python
 |  540 bytes | ██▌   | [2019, Day 21](2019/21), Part 2, Python
+|  537 bytes | ██▌   | [2026, Day 05](2026/05), Parts 1+2, Python
 |  532 bytes | ██▍   | [2021, Day 19](2021/19), Part 1, Python
 |  530 bytes | ██▍   | [2015, Day 22](2015/22), Part 1, Python
 |  529 bytes | ██▍   | [2023, Day 10](2023/10), Part 2, Python (flood fill)
@@ -697,6 +701,7 @@
 |  492 bytes | ██▎   | [2022, Day 21](2022/21), Parts 1+2, Python (equation inversion)
 |  488 bytes | ██▎   | [2019, Day 21](2019/21), Part 1, Python
 |  480 bytes | ██▎   | [2018, Day 13](2018/13), Part 1, Python
+|  480 bytes | ██▎   | [2026, Day 05](2026/05), Part 2, Python
 |  478 bytes | ██▎   | [2024, Day 21](2024/21), Part 1, Python
 |  476 bytes | ██▏   | [2023, Day 20](2023/20), Part 1, Python
 |  473 bytes | ██▏   | [2019, Day 12](2019/12), Part 2, Python (derived from part 1 solution)
@@ -704,6 +709,7 @@
 |  468 bytes | ██▏   | [2022, Day 17](2022/17), Part 2, Python
 |  466 bytes | ██▏   | [2022, Day 24](2022/24), Parts 1+2, Python
 |  466 bytes | ██▏   | [2023, Day 16](2023/16), Part 2, Python
+|  463 bytes | ██▏   | [2026, Day 05](2026/05), Part 1, Python
 |  462 bytes | ██▏   | [2019, Day 07](2019/07), Part 1, Python
 |  457 bytes | ██▏   | [2018, Day 18](2018/18), Part 1, Python
 |  455 bytes | ██▏   | [2021, Day 08](2021/08), Part 2, Python
@@ -1859,3 +1865,6 @@
 | <100 ms | ▏     | [2026, Day 04](2026/04), Part 1, Python (dictionary collision)
 | <100 ms | ▏     | [2026, Day 04](2026/04), Part 1, Python (slices and sets)
 | <100 ms | ▏     | [2026, Day 04](2026/04), Part 2, Python (slices and sets)
+| <100 ms | ▏     | [2026, Day 05](2026/05), Part 1, Python
+| <100 ms | ▏     | [2026, Day 05](2026/05), Part 2, Python
+| <100 ms | ▏     | [2026, Day 05](2026/05), Parts 1+2, Python

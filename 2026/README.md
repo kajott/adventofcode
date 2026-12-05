@@ -6,3 +6,4 @@
 |  [2](02) | ★★★☆☆ | ★☆☆☆☆      | modular arithmetic and summation
 |  [3](03) | ★★★★☆ | ★★☆☆☆      | find squares in a map
 |  [4](04) | ★★★☆☆ | ★★☆☆☆      | pattern construction and matching
+|  [5](05) | ★★★★☆ | ★★☆☆☆      | math operator applying and BFS
