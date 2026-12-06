@@ -624,6 +624,9 @@
 |  463 bytes | ██▏   | <100 ms | ▏     | [2026, Day 05](2026/05), Part 1, Python
 |  480 bytes | ██▎   | <100 ms | ▏     | [2026, Day 05](2026/05), Part 2, Python
 |  537 bytes | ██▌   | <100 ms | ▏     | [2026, Day 05](2026/05), Parts 1+2, Python
+|  239 bytes | █▏    | <100 ms | ▏     | [2026, Day 06](2026/06), Part 1, Python
+|  608 bytes | ██▊   | <100 ms | ▏     | [2026, Day 06](2026/06), Part 2, Python (line sweep)
+|  589 bytes | ██▋   | <100 ms | ▏     | [2026, Day 06](2026/06), Part 2, Python (two corners)
 
 
 ## Solutions by Size
@@ -662,9 +665,11 @@
 |  614 bytes | ██▊   | [2018, Day 22](2018/22), Part 2, Python (simple)
 |  614 bytes | ██▊   | [2022, Day 20](2022/20), Parts 1+2, C (linked list)
 |  610 bytes | ██▊   | [2021, Day 19](2021/19), Part 2, Python
+|  608 bytes | ██▊   | [2026, Day 06](2026/06), Part 2, Python (line sweep)
 |  603 bytes | ██▊   | [2019, Day 07](2019/07), Part 2, Python
 |  601 bytes | ██▊   | [2018, Day 22](2018/22), Part 2, Python (optimized)
 |  601 bytes | ██▊   | [2023, Day 24](2023/24), Part 2, Python (single hailstone triple)
+|  589 bytes | ██▋   | [2026, Day 06](2026/06), Part 2, Python (two corners)
 |  586 bytes | ██▋   | [2017, Day 14](2017/14), Part 2, Python
 |  575 bytes | ██▋   | [2019, Day 10](2019/10), Part 2, Python
 |  569 bytes | ██▋   | [2018, Day 13](2018/13), Part 2, Python
@@ -949,6 +954,7 @@
 |  240 bytes | █▏    | [2015, Day 19](2015/19), Part 2, Python (dumb DFS)
 |  240 bytes | █▏    | [2025, Day 10](2025/10), Part 2, Python (using SciPy)
 |  239 bytes | █▏    | [2024, Day 11](2024/11), Part 2, Python (type-and-frequency)
+|  239 bytes | █▏    | [2026, Day 06](2026/06), Part 1, Python
 |  238 bytes | █▏    | [2015, Day 24](2015/24), Parts 1+2, Python (proper algorithm)
 |  238 bytes | █▏    | [2023, Day 08](2023/08), Part 2, Python
 |  238 bytes | █▏    | [2024, Day 22](2024/22), Part 2, Python
@@ -1868,3 +1874,6 @@
 | <100 ms | ▏     | [2026, Day 05](2026/05), Part 1, Python
 | <100 ms | ▏     | [2026, Day 05](2026/05), Part 2, Python
 | <100 ms | ▏     | [2026, Day 05](2026/05), Parts 1+2, Python
+| <100 ms | ▏     | [2026, Day 06](2026/06), Part 1, Python
+| <100 ms | ▏     | [2026, Day 06](2026/06), Part 2, Python (line sweep)
+| <100 ms | ▏     | [2026, Day 06](2026/06), Part 2, Python (two corners)
