@@ -10,50 +10,60 @@
 
 |       Size |       | Runtime |       | Year, Day, Part, Solution
 |-----------:|:------|--------:|:------|:-------------------------
-|  110 bytes | █     | <100 ms | ▏     | [Day 01](01), Part 1, Python (`collections.Counter`)
-|  112 bytes | █     | <100 ms | ▏     | [Day 01](01), Part 2, Python (`collections.Counter`)
-|  127 bytes | █▏    | <100 ms | ▏     | [Day 01](01), Part 1, Python (manual histogramming)
-|  127 bytes | █▏    | <100 ms | ▏     | [Day 01](01), Part 2, Python (manual histogramming)
-|   97 bytes | ▉     | <100 ms | ▏     | [Day 02](02), Part 1, Python
-|  119 bytes | █▏    | <100 ms | ▏     | [Day 02](02), Part 2, Python
-|  182 bytes | █▋    | <100 ms | ▏     | [Day 03](03), Part 1, Python (list of sets)
-|  161 bytes | █▍    | ~250 ms | █▎    | [Day 03](03), Part 1, Python (set of complex numbers)
-|  153 bytes | █▍    | ~500 ms | ██▏   | [Day 03](03), Part 2, Python (set of complex numbers)
-|  149 bytes | █▍    | <100 ms | ▏     | [Day 04](04), Part 1, Python (dictionary collision)
-|  150 bytes | █▍    |    ~5 s | █████ | [Day 04](04), Part 2, Python (dictionary collision)
-|  113 bytes | █     | <100 ms | ▏     | [Day 04](04), Part 1, Python (slices and sets)
-|  114 bytes | █     | <100 ms | ▏     | [Day 04](04), Part 2, Python (slices and sets)
-|  463 bytes | ███▉  | <100 ms | ▏     | [Day 05](05), Part 1, Python
-|  480 bytes | ████  | <100 ms | ▏     | [Day 05](05), Part 2, Python
-|  537 bytes | ████▍ | <100 ms | ▏     | [Day 05](05), Parts 1+2, Python
-|  239 bytes | ██    | <100 ms | ▏     | [Day 06](06), Part 1, Python
-|  608 bytes | █████ | <100 ms | ▏     | [Day 06](06), Part 2, Python (line sweep)
-|  589 bytes | ████▉ | <100 ms | ▏     | [Day 06](06), Part 2, Python (two corners)
+|  110 bytes | ▊     | <100 ms | ▏     | [Day 01](01), Part 1, Python (`collections.Counter`)
+|  112 bytes | ▊     | <100 ms | ▏     | [Day 01](01), Part 2, Python (`collections.Counter`)
+|  127 bytes | ▉     | <100 ms | ▏     | [Day 01](01), Part 1, Python (manual histogramming)
+|  127 bytes | ▉     | <100 ms | ▏     | [Day 01](01), Part 2, Python (manual histogramming)
+|   97 bytes | ▋     | <100 ms | ▏     | [Day 02](02), Part 1, Python
+|  119 bytes | ▊     | <100 ms | ▏     | [Day 02](02), Part 2, Python
+|  182 bytes | █▏    | <100 ms | ▏     | [Day 03](03), Part 1, Python (list of sets)
+|  161 bytes | █     | ~250 ms | █▎    | [Day 03](03), Part 1, Python (set of complex numbers)
+|  153 bytes | █     | ~500 ms | ██▏   | [Day 03](03), Part 2, Python (set of complex numbers)
+|  149 bytes | █     | <100 ms | ▏     | [Day 04](04), Part 1, Python (dictionary collision)
+|  150 bytes | █     |    ~5 s | █████ | [Day 04](04), Part 2, Python (dictionary collision)
+|  113 bytes | ▊     | <100 ms | ▏     | [Day 04](04), Part 1, Python (slices and sets)
+|  114 bytes | ▊     | <100 ms | ▏     | [Day 04](04), Part 2, Python (slices and sets)
+|  463 bytes | ██▊   | <100 ms | ▏     | [Day 05](05), Part 1, Python
+|  480 bytes | ██▉   | <100 ms | ▏     | [Day 05](05), Part 2, Python
+|  537 bytes | ███▏  | <100 ms | ▏     | [Day 05](05), Parts 1+2, Python
+|  239 bytes | █▌    | <100 ms | ▏     | [Day 06](06), Part 1, Python
+|  608 bytes | ███▌  | <100 ms | ▏     | [Day 06](06), Part 2, Python (line sweep)
+|  589 bytes | ███▍  | <100 ms | ▏     | [Day 06](06), Part 2, Python (two corners)
+|  134 bytes | ▉     | <100 ms | ▏     | [Day 08](08), Part 1, Python
+|  210 bytes | █▎    | <100 ms | ▏     | [Day 08](08), Part 2, Python (tail recursion)
+|  193 bytes | █▎    | <100 ms | ▏     | [Day 08](08), Part 2, Python (iteration)
+|  526 bytes | ███▏  | ~250 ms | █▎    | [Day 09](09), Part 1, Python
+|  868 bytes | █████ | ~250 ms | █▎    | [Day 09](09), Part 2, Python
 
 
 ## Solutions by Size
 
 |       Size |       | Year, Day, Part, Solution
 |-----------:|:------|:-------------------------
-|  608 bytes | █████ | [Day 06](06), Part 2, Python (line sweep)
-|  589 bytes | ████▉ | [Day 06](06), Part 2, Python (two corners)
-|  537 bytes | ████▍ | [Day 05](05), Parts 1+2, Python
-|  480 bytes | ████  | [Day 05](05), Part 2, Python
-|  463 bytes | ███▉  | [Day 05](05), Part 1, Python
-|  239 bytes | ██    | [Day 06](06), Part 1, Python
-|  182 bytes | █▋    | [Day 03](03), Part 1, Python (list of sets)
-|  161 bytes | █▍    | [Day 03](03), Part 1, Python (set of complex numbers)
-|  153 bytes | █▍    | [Day 03](03), Part 2, Python (set of complex numbers)
-|  150 bytes | █▍    | [Day 04](04), Part 2, Python (dictionary collision)
-|  149 bytes | █▍    | [Day 04](04), Part 1, Python (dictionary collision)
-|  127 bytes | █▏    | [Day 01](01), Part 1, Python (manual histogramming)
-|  127 bytes | █▏    | [Day 01](01), Part 2, Python (manual histogramming)
-|  119 bytes | █▏    | [Day 02](02), Part 2, Python
-|  114 bytes | █     | [Day 04](04), Part 2, Python (slices and sets)
-|  113 bytes | █     | [Day 04](04), Part 1, Python (slices and sets)
-|  112 bytes | █     | [Day 01](01), Part 2, Python (`collections.Counter`)
-|  110 bytes | █     | [Day 01](01), Part 1, Python (`collections.Counter`)
-|   97 bytes | ▉     | [Day 02](02), Part 1, Python
+|  868 bytes | █████ | [Day 09](09), Part 2, Python
+|  608 bytes | ███▌  | [Day 06](06), Part 2, Python (line sweep)
+|  589 bytes | ███▍  | [Day 06](06), Part 2, Python (two corners)
+|  537 bytes | ███▏  | [Day 05](05), Parts 1+2, Python
+|  526 bytes | ███▏  | [Day 09](09), Part 1, Python
+|  480 bytes | ██▉   | [Day 05](05), Part 2, Python
+|  463 bytes | ██▊   | [Day 05](05), Part 1, Python
+|  239 bytes | █▌    | [Day 06](06), Part 1, Python
+|  210 bytes | █▎    | [Day 08](08), Part 2, Python (tail recursion)
+|  193 bytes | █▎    | [Day 08](08), Part 2, Python (iteration)
+|  182 bytes | █▏    | [Day 03](03), Part 1, Python (list of sets)
+|  161 bytes | █     | [Day 03](03), Part 1, Python (set of complex numbers)
+|  153 bytes | █     | [Day 03](03), Part 2, Python (set of complex numbers)
+|  150 bytes | █     | [Day 04](04), Part 2, Python (dictionary collision)
+|  149 bytes | █     | [Day 04](04), Part 1, Python (dictionary collision)
+|  134 bytes | ▉     | [Day 08](08), Part 1, Python
+|  127 bytes | ▉     | [Day 01](01), Part 1, Python (manual histogramming)
+|  127 bytes | ▉     | [Day 01](01), Part 2, Python (manual histogramming)
+|  119 bytes | ▊     | [Day 02](02), Part 2, Python
+|  114 bytes | ▊     | [Day 04](04), Part 2, Python (slices and sets)
+|  113 bytes | ▊     | [Day 04](04), Part 1, Python (slices and sets)
+|  112 bytes | ▊     | [Day 01](01), Part 2, Python (`collections.Counter`)
+|  110 bytes | ▊     | [Day 01](01), Part 1, Python (`collections.Counter`)
+|   97 bytes | ▋     | [Day 02](02), Part 1, Python
 
 
 ## Solutions by Runtime
@@ -63,6 +73,8 @@
 |    ~5 s | █████ | [Day 04](04), Part 2, Python (dictionary collision)
 | ~500 ms | ██▏   | [Day 03](03), Part 2, Python (set of complex numbers)
 | ~250 ms | █▎    | [Day 03](03), Part 1, Python (set of complex numbers)
+| ~250 ms | █▎    | [Day 09](09), Part 1, Python
+| ~250 ms | █▎    | [Day 09](09), Part 2, Python
 | <100 ms | ▏     | [Day 01](01), Part 1, Python (`collections.Counter`)
 | <100 ms | ▏     | [Day 01](01), Part 2, Python (`collections.Counter`)
 | <100 ms | ▏     | [Day 01](01), Part 1, Python (manual histogramming)
@@ -79,3 +91,6 @@
 | <100 ms | ▏     | [Day 06](06), Part 1, Python
 | <100 ms | ▏     | [Day 06](06), Part 2, Python (line sweep)
 | <100 ms | ▏     | [Day 06](06), Part 2, Python (two corners)
+| <100 ms | ▏     | [Day 08](08), Part 1, Python
+| <100 ms | ▏     | [Day 08](08), Part 2, Python (tail recursion)
+| <100 ms | ▏     | [Day 08](08), Part 2, Python (iteration)
