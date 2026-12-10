@@ -34,6 +34,8 @@
 |  193 bytes | █▎    | <100 ms | ▏     | [Day 08](08), Part 2, Python (iteration)
 |  526 bytes | ███▏  | ~250 ms | █▎    | [Day 09](09), Part 1, Python
 |  868 bytes | █████ | ~250 ms | █▎    | [Day 09](09), Part 2, Python
+|  314 bytes | █▉    | <100 ms | ▏     | [Day 10](10), Part 1, Python
+|  603 bytes | ███▌  |    ~2 s | ███▉  | [Day 10](10), Part 2, Python
 
 
 ## Solutions by Size
@@ -42,11 +44,13 @@
 |-----------:|:------|:-------------------------
 |  868 bytes | █████ | [Day 09](09), Part 2, Python
 |  608 bytes | ███▌  | [Day 06](06), Part 2, Python (line sweep)
+|  603 bytes | ███▌  | [Day 10](10), Part 2, Python
 |  589 bytes | ███▍  | [Day 06](06), Part 2, Python (two corners)
 |  537 bytes | ███▏  | [Day 05](05), Parts 1+2, Python
 |  526 bytes | ███▏  | [Day 09](09), Part 1, Python
 |  480 bytes | ██▉   | [Day 05](05), Part 2, Python
 |  463 bytes | ██▊   | [Day 05](05), Part 1, Python
+|  314 bytes | █▉    | [Day 10](10), Part 1, Python
 |  239 bytes | █▌    | [Day 06](06), Part 1, Python
 |  210 bytes | █▎    | [Day 08](08), Part 2, Python (tail recursion)
 |  193 bytes | █▎    | [Day 08](08), Part 2, Python (iteration)
@@ -71,6 +75,7 @@
 | Runtime |       | Year, Day, Part, Solution
 |--------:|:------|:-------------------------
 |    ~5 s | █████ | [Day 04](04), Part 2, Python (dictionary collision)
+|    ~2 s | ███▉  | [Day 10](10), Part 2, Python
 | ~500 ms | ██▏   | [Day 03](03), Part 2, Python (set of complex numbers)
 | ~250 ms | █▎    | [Day 03](03), Part 1, Python (set of complex numbers)
 | ~250 ms | █▎    | [Day 09](09), Part 1, Python
@@ -94,3 +99,4 @@
 | <100 ms | ▏     | [Day 08](08), Part 1, Python
 | <100 ms | ▏     | [Day 08](08), Part 2, Python (tail recursion)
 | <100 ms | ▏     | [Day 08](08), Part 2, Python (iteration)
+| <100 ms | ▏     | [Day 10](10), Part 1, Python

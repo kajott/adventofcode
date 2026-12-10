@@ -632,6 +632,8 @@
 |  193 bytes | █     | <100 ms | ▏     | [2026, Day 08](2026/08), Part 2, Python (iteration)
 |  526 bytes | ██▍   | ~250 ms | ▌     | [2026, Day 09](2026/09), Part 1, Python
 |  868 bytes | ███▉  | ~250 ms | ▌     | [2026, Day 09](2026/09), Part 2, Python
+|  314 bytes | █▌    | <100 ms | ▏     | [2026, Day 10](2026/10), Part 1, Python
+|  603 bytes | ██▊   |    ~2 s | █▎    | [2026, Day 10](2026/10), Part 2, Python
 
 
 ## Solutions by Size
@@ -673,6 +675,7 @@
 |  610 bytes | ██▊   | [2021, Day 19](2021/19), Part 2, Python
 |  608 bytes | ██▊   | [2026, Day 06](2026/06), Part 2, Python (line sweep)
 |  603 bytes | ██▊   | [2019, Day 07](2019/07), Part 2, Python
+|  603 bytes | ██▊   | [2026, Day 10](2026/10), Part 2, Python
 |  601 bytes | ██▊   | [2018, Day 22](2018/22), Part 2, Python (optimized)
 |  601 bytes | ██▊   | [2023, Day 24](2023/24), Part 2, Python (single hailstone triple)
 |  589 bytes | ██▋   | [2026, Day 06](2026/06), Part 2, Python (two corners)
@@ -857,6 +860,7 @@
 |  314 bytes | █▌    | [2018, Day 14](2018/14), Part 2, C
 |  314 bytes | █▌    | [2019, Day 14](2019/14), Part 1, Python
 |  314 bytes | █▌    | [2022, Day 14](2022/14), Part 2, Python (sweep approach)
+|  314 bytes | █▌    | [2026, Day 10](2026/10), Part 1, Python
 |  312 bytes | █▌    | [2022, Day 12](2022/12), Parts 1+2, Python
 |  311 bytes | █▌    | [2021, Day 09](2021/09), Part 2, Python (using arbitrary seeds)
 |  310 bytes | █▌    | [2023, Day 11](2023/11), Part 1, Python (duplicating rows and columns)
@@ -1397,6 +1401,7 @@
 |    ~2 s | █▎    | [2022, Day 20](2022/20), Part 2, Python (linked list)
 |    ~2 s | █▎    | [2024, Day 16](2024/16), Part 1, Python
 |    ~2 s | █▎    | [2025, Day 02](2025/02), Part 2, Python (regular expressions)
+|    ~2 s | █▎    | [2026, Day 10](2026/10), Part 2, Python
 |  ~1.5 s | █▏    | [2015, Day 13](2015/13), Part 2, Python
 |  ~1.5 s | █▏    | [2016, Day 19](2016/19), Part 1, Python
 |  ~1.5 s | █▏    | [2019, Day 10](2019/10), Part 1, Python
@@ -1892,3 +1897,4 @@
 | <100 ms | ▏     | [2026, Day 08](2026/08), Part 1, Python
 | <100 ms | ▏     | [2026, Day 08](2026/08), Part 2, Python (tail recursion)
 | <100 ms | ▏     | [2026, Day 08](2026/08), Part 2, Python (iteration)
+| <100 ms | ▏     | [2026, Day 10](2026/10), Part 1, Python
