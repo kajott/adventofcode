@@ -36,6 +36,9 @@
 |  868 bytes | █████ | ~250 ms | █▎    | [Day 09](09), Part 2, Python
 |  314 bytes | █▉    | <100 ms | ▏     | [Day 10](10), Part 1, Python
 |  603 bytes | ███▌  |    ~2 s | ███▉  | [Day 10](10), Part 2, Python
+|  149 bytes | █     | <100 ms | ▏     | [Day 11](11), Part 1, Python
+|  581 bytes | ███▍  | ~350 ms | █▊    | [Day 11](11), Part 2, Python
+|  838 bytes | ████▉ |  ~1.5 s | ███▌  | [Day 12](12), Part 1, Python
 
 
 ## Solutions by Size
@@ -43,9 +46,11 @@
 |       Size |       | Year, Day, Part, Solution
 |-----------:|:------|:-------------------------
 |  868 bytes | █████ | [Day 09](09), Part 2, Python
+|  838 bytes | ████▉ | [Day 12](12), Part 1, Python
 |  608 bytes | ███▌  | [Day 06](06), Part 2, Python (line sweep)
 |  603 bytes | ███▌  | [Day 10](10), Part 2, Python
 |  589 bytes | ███▍  | [Day 06](06), Part 2, Python (two corners)
+|  581 bytes | ███▍  | [Day 11](11), Part 2, Python
 |  537 bytes | ███▏  | [Day 05](05), Parts 1+2, Python
 |  526 bytes | ███▏  | [Day 09](09), Part 1, Python
 |  480 bytes | ██▉   | [Day 05](05), Part 2, Python
@@ -59,6 +64,7 @@
 |  153 bytes | █     | [Day 03](03), Part 2, Python (set of complex numbers)
 |  150 bytes | █     | [Day 04](04), Part 2, Python (dictionary collision)
 |  149 bytes | █     | [Day 04](04), Part 1, Python (dictionary collision)
+|  149 bytes | █     | [Day 11](11), Part 1, Python
 |  134 bytes | ▉     | [Day 08](08), Part 1, Python
 |  127 bytes | ▉     | [Day 01](01), Part 1, Python (manual histogramming)
 |  127 bytes | ▉     | [Day 01](01), Part 2, Python (manual histogramming)
@@ -76,7 +82,9 @@
 |--------:|:------|:-------------------------
 |    ~5 s | █████ | [Day 04](04), Part 2, Python (dictionary collision)
 |    ~2 s | ███▉  | [Day 10](10), Part 2, Python
+|  ~1.5 s | ███▌  | [Day 12](12), Part 1, Python
 | ~500 ms | ██▏   | [Day 03](03), Part 2, Python (set of complex numbers)
+| ~350 ms | █▊    | [Day 11](11), Part 2, Python
 | ~250 ms | █▎    | [Day 03](03), Part 1, Python (set of complex numbers)
 | ~250 ms | █▎    | [Day 09](09), Part 1, Python
 | ~250 ms | █▎    | [Day 09](09), Part 2, Python
@@ -100,3 +108,4 @@
 | <100 ms | ▏     | [Day 08](08), Part 2, Python (tail recursion)
 | <100 ms | ▏     | [Day 08](08), Part 2, Python (iteration)
 | <100 ms | ▏     | [Day 10](10), Part 1, Python
+| <100 ms | ▏     | [Day 11](11), Part 1, Python

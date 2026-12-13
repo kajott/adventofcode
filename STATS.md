@@ -634,6 +634,9 @@
 |  868 bytes | ███▉  | ~250 ms | ▌     | [2026, Day 09](2026/09), Part 2, Python
 |  314 bytes | █▌    | <100 ms | ▏     | [2026, Day 10](2026/10), Part 1, Python
 |  603 bytes | ██▊   |    ~2 s | █▎    | [2026, Day 10](2026/10), Part 2, Python
+|  149 bytes | ▊     | <100 ms | ▏     | [2026, Day 11](2026/11), Part 1, Python
+|  581 bytes | ██▋   | ~350 ms | ▋     | [2026, Day 11](2026/11), Part 2, Python
+|  838 bytes | ███▊  |  ~1.5 s | █▏    | [2026, Day 12](2026/12), Part 1, Python
 
 
 ## Solutions by Size
@@ -650,6 +653,7 @@
 |  868 bytes | ███▉  | [2026, Day 09](2026/09), Part 2, Python
 |  842 bytes | ███▊  | [2019, Day 18](2019/18), Part 2, Python
 |  839 bytes | ███▊  | [2018, Day 24](2018/24), Parts 1+2, Python
+|  838 bytes | ███▊  | [2026, Day 12](2026/12), Part 1, Python
 |  812 bytes | ███▋  | [2018, Day 16](2018/16), Part 2, Python
 |  789 bytes | ███▌  | [2023, Day 23](2023/23), Part 2, Python (generating and running C code)
 |  773 bytes | ███▌  | [2019, Day 15](2019/15), Part 2, Python
@@ -680,6 +684,7 @@
 |  601 bytes | ██▊   | [2023, Day 24](2023/24), Part 2, Python (single hailstone triple)
 |  589 bytes | ██▋   | [2026, Day 06](2026/06), Part 2, Python (two corners)
 |  586 bytes | ██▋   | [2017, Day 14](2017/14), Part 2, Python
+|  581 bytes | ██▋   | [2026, Day 11](2026/11), Part 2, Python
 |  575 bytes | ██▋   | [2019, Day 10](2019/10), Part 2, Python
 |  569 bytes | ██▋   | [2018, Day 13](2018/13), Part 2, Python
 |  562 bytes | ██▌   | [2018, Day 18](2018/18), Part 2, Python
@@ -1135,6 +1140,7 @@
 |  149 bytes | ▊     | [2019, Day 02](2019/02), Part 1, Python
 |  149 bytes | ▊     | [2024, Day 03](2024/03), Part 2, Python
 |  149 bytes | ▊     | [2026, Day 04](2026/04), Part 1, Python (dictionary collision)
+|  149 bytes | ▊     | [2026, Day 11](2026/11), Part 1, Python
 |  148 bytes | ▊     | [2015, Day 20](2015/20), Part 2, Python
 |  148 bytes | ▊     | [2024, Day 07](2024/07), Part 1, Python
 |  147 bytes | ▊     | [2016, Day 07](2016/07), Part 1, Python
@@ -1420,6 +1426,7 @@
 |  ~1.5 s | █▏    | [2025, Day 02](2025/02), Part 1, Python
 |  ~1.5 s | █▏    | [2025, Day 08](2025/08), Part 1, Python
 |  ~1.5 s | █▏    | [2025, Day 10](2025/10), Part 2, Python (handwritten algebra)
+|  ~1.5 s | █▏    | [2026, Day 12](2026/12), Part 1, Python
 |    ~1 s | █     | [2015, Day 15](2015/15), Part 1, Python
 |    ~1 s | █     | [2015, Day 15](2015/15), Part 2, Python
 |    ~1 s | █     | [2015, Day 18](2015/18), Part 1, Python
@@ -1490,6 +1497,7 @@
 | ~350 ms | ▋     | [2022, Day 17](2022/17), Part 2, Python
 | ~350 ms | ▋     | [2023, Day 20](2023/20), Part 2, Python (simulation)
 | ~350 ms | ▋     | [2024, Day 11](2024/11), Part 1, Python
+| ~350 ms | ▋     | [2026, Day 11](2026/11), Part 2, Python
 | ~300 ms | ▌     | [2019, Day 15](2019/15), Part 1, Python
 | ~300 ms | ▌     | [2019, Day 15](2019/15), Part 2, Python
 | ~300 ms | ▌     | [2019, Day 18](2019/18), Part 1, Python
@@ -1898,3 +1906,4 @@
 | <100 ms | ▏     | [2026, Day 08](2026/08), Part 2, Python (tail recursion)
 | <100 ms | ▏     | [2026, Day 08](2026/08), Part 2, Python (iteration)
 | <100 ms | ▏     | [2026, Day 10](2026/10), Part 1, Python
+| <100 ms | ▏     | [2026, Day 11](2026/11), Part 1, Python

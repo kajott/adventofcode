@@ -23,3 +23,5 @@ My solutions are mostly written in Python 2.7 (or 3.9+ since 2023), with the occ
 * C code is "self-compiling" when marked executable on Unix (i.e. it compiles and runs itself, making the C program more or less behave like a script).
 * A "she-bang" is however *not* included for Python files.
 * C code uses the occasional line break where it's not strictly necessary to make it at least a tiny bit readable.
+
+In addition, there are occasional non-golf implementations in other languages, like 16-bit x86 assembly, or Rust.

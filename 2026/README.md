@@ -11,4 +11,6 @@
 |   7      | ★★★★☆ | ★★★★★      | large linear system solving
 |  [8](08) | ★★★☆☆ | ★★★☆☆      | quasi-periodic pattern reconstruction
 |  [9](09) | ★★★★★ | ★★★★☆      | constraint solving with loop detection
-| [10](10) | ★★★★☆ | ★★★☆☆      | A* pathfinding
+| [10](10) | ★★★★☆ | ★★★★☆      | A* pathfinding
+| [11](11) | ★★★★☆ | ★★★★☆      | 1D range operations
+| [12](12) | ★★★★☆ | ★★★★☆      | recursive pathfinding
