@@ -19,4 +19,4 @@ With that in mind, a solution becomes palpable: For recursive mazes, port-to-por
 
 My initial implementation was non-golf due to the complexity and the lots of fine tuning to get the conditions exactly right. That one already skipped a few obvious optimizations as a sacrifice to simplicitly, and the golf version (that's otherwise a direct edit from the non-golf one) skips a few additional shortcuts to save space, ending up at around one third the performance.
 
-* Part 1, Python: 838 bytes, ~1.5 s
+* Part 1, Python: 838 bytes, ~3.5 s

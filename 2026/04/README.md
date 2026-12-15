@@ -18,6 +18,6 @@ My initial solution was based on entering the given characters into a dictionary
 Later, I became aware of an alternate approach that's even faster and much more compact too: If there's a valid sequence of length _L_, every _L_'th character in the string must be either identical or a question mark. This is very easy to write down using Python's slice syntax and sets.
 
 * Part 1, Python (dictionary collision): 149 bytes, <100 ms
-* Part 2, Python (dictionary collision): 150 bytes, ~5 s
+* Part 2, Python (dictionary collision): 150 bytes, ~8 s
 * Part 1, Python (slices and sets): 113 bytes, <100 ms
 * Part 2, Python (slices and sets): 114 bytes, <100 ms

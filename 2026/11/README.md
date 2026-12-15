@@ -20,4 +20,4 @@ So, tracking individual numbers isn't a viable way to solve this. However, analy
 I traded roughly 50% of runtime performance for a few bytes of size savings by having the "only keep values larger than X" function repeatedly delete elements from the beginning of a list instead of tracking the new start and only deleting once.
 
 * Part 1, Python: 149 bytes, <100 ms
-* Part 2, Python: 581 bytes, ~350 ms
+* Part 2, Python: 581 bytes, ~1 s

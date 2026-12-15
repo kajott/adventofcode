@@ -17,10 +17,10 @@
 |   97 bytes | ▋     | <100 ms | ▏     | [Day 02](02), Part 1, Python
 |  119 bytes | ▊     | <100 ms | ▏     | [Day 02](02), Part 2, Python
 |  182 bytes | █▏    | <100 ms | ▏     | [Day 03](03), Part 1, Python (list of sets)
-|  161 bytes | █     | ~250 ms | █▎    | [Day 03](03), Part 1, Python (set of complex numbers)
-|  153 bytes | █     | ~500 ms | ██▏   | [Day 03](03), Part 2, Python (set of complex numbers)
+|  161 bytes | █     | ~250 ms | █▏    | [Day 03](03), Part 1, Python (set of complex numbers)
+|  153 bytes | █     | ~500 ms | █▉    | [Day 03](03), Part 2, Python (set of complex numbers)
 |  149 bytes | █     | <100 ms | ▏     | [Day 04](04), Part 1, Python (dictionary collision)
-|  150 bytes | █     |    ~5 s | █████ | [Day 04](04), Part 2, Python (dictionary collision)
+|  150 bytes | █     |    ~8 s | █████ | [Day 04](04), Part 2, Python (dictionary collision)
 |  113 bytes | ▊     | <100 ms | ▏     | [Day 04](04), Part 1, Python (slices and sets)
 |  114 bytes | ▊     | <100 ms | ▏     | [Day 04](04), Part 2, Python (slices and sets)
 |  463 bytes | ██▊   | <100 ms | ▏     | [Day 05](05), Part 1, Python
@@ -30,18 +30,18 @@
 |  608 bytes | ███▌  | <100 ms | ▏     | [Day 06](06), Part 2, Python (line sweep)
 |  589 bytes | ███▍  | <100 ms | ▏     | [Day 06](06), Part 2, Python (two corners)
 |  353 bytes | ██▏   | <100 ms | ▏     | [Day 07](07), Part 1, Python
-|  383 bytes | ██▎   | ~250 ms | █▎    | [Day 07](07), Part 2, Python (Z3)
-|  564 bytes | ███▎  | ~300 ms | █▌    | [Day 07](07), Part 2, Python (Gaussian Elimination)
+|  383 bytes | ██▎   | ~500 ms | █▉    | [Day 07](07), Part 2, Python (Z3)
+|  564 bytes | ███▎  | ~700 ms | ██▎   | [Day 07](07), Part 2, Python (Gaussian Elimination)
 |  134 bytes | ▉     | <100 ms | ▏     | [Day 08](08), Part 1, Python
 |  210 bytes | █▎    | <100 ms | ▏     | [Day 08](08), Part 2, Python (tail recursion)
 |  193 bytes | █▎    | <100 ms | ▏     | [Day 08](08), Part 2, Python (iteration)
-|  526 bytes | ███▏  | ~250 ms | █▎    | [Day 09](09), Part 1, Python
-|  868 bytes | █████ | ~250 ms | █▎    | [Day 09](09), Part 2, Python
+|  526 bytes | ███▏  | ~350 ms | █▌    | [Day 09](09), Part 1, Python
+|  868 bytes | █████ | ~400 ms | █▋    | [Day 09](09), Part 2, Python
 |  314 bytes | █▉    | <100 ms | ▏     | [Day 10](10), Part 1, Python
-|  603 bytes | ███▌  |    ~2 s | ███▉  | [Day 10](10), Part 2, Python
+|  603 bytes | ███▌  |    ~4 s | ████▎ | [Day 10](10), Part 2, Python
 |  149 bytes | █     | <100 ms | ▏     | [Day 11](11), Part 1, Python
-|  581 bytes | ███▍  | ~350 ms | █▊    | [Day 11](11), Part 2, Python
-|  838 bytes | ████▉ |  ~1.5 s | ███▌  | [Day 12](12), Part 1, Python
+|  581 bytes | ███▍  |    ~1 s | ██▊   | [Day 11](11), Part 2, Python
+|  838 bytes | ████▉ |  ~3.5 s | ████▏ | [Day 12](12), Part 1, Python
 
 
 ## Solutions by Size
@@ -86,16 +86,16 @@
 
 | Runtime |       | Year, Day, Part, Solution
 |--------:|:------|:-------------------------
-|    ~5 s | █████ | [Day 04](04), Part 2, Python (dictionary collision)
-|    ~2 s | ███▉  | [Day 10](10), Part 2, Python
-|  ~1.5 s | ███▌  | [Day 12](12), Part 1, Python
-| ~500 ms | ██▏   | [Day 03](03), Part 2, Python (set of complex numbers)
-| ~350 ms | █▊    | [Day 11](11), Part 2, Python
-| ~300 ms | █▌    | [Day 07](07), Part 2, Python (Gaussian Elimination)
-| ~250 ms | █▎    | [Day 03](03), Part 1, Python (set of complex numbers)
-| ~250 ms | █▎    | [Day 07](07), Part 2, Python (Z3)
-| ~250 ms | █▎    | [Day 09](09), Part 1, Python
-| ~250 ms | █▎    | [Day 09](09), Part 2, Python
+|    ~8 s | █████ | [Day 04](04), Part 2, Python (dictionary collision)
+|    ~4 s | ████▎ | [Day 10](10), Part 2, Python
+|  ~3.5 s | ████▏ | [Day 12](12), Part 1, Python
+|    ~1 s | ██▊   | [Day 11](11), Part 2, Python
+| ~700 ms | ██▎   | [Day 07](07), Part 2, Python (Gaussian Elimination)
+| ~500 ms | █▉    | [Day 03](03), Part 2, Python (set of complex numbers)
+| ~500 ms | █▉    | [Day 07](07), Part 2, Python (Z3)
+| ~400 ms | █▋    | [Day 09](09), Part 2, Python
+| ~350 ms | █▌    | [Day 09](09), Part 1, Python
+| ~250 ms | █▏    | [Day 03](03), Part 1, Python (set of complex numbers)
 | <100 ms | ▏     | [Day 01](01), Part 1, Python (`collections.Counter`)
 | <100 ms | ▏     | [Day 01](01), Part 2, Python (`collections.Counter`)
 | <100 ms | ▏     | [Day 01](01), Part 1, Python (manual histogramming)

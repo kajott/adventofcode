@@ -21,5 +21,5 @@ Getting to that "proper" check is the complicated part though. The gist is as fo
 
 The code size is quite substantial here, due to all the rules that need to be implemented. I can imagine that this could be golfed even tighter, but I didn't pursue it any further. Instead, I even created a version that's almost 100 bytes larger, but visualizes the resulting maze in glorious Unicode box drawing characters.
 
-* Part 1, Python: 526 bytes, ~250 ms
-* Part 2, Python: 868 bytes, ~250 ms
+* Part 1, Python: 526 bytes, ~350 ms
+* Part 2, Python: 868 bytes, ~400 ms

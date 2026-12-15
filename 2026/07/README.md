@@ -14,5 +14,5 @@ For part 2, my initial hunch was that indirect relations also need to be resolve
 By graphing the relations of the rules to each other, the reason for this became clear: Some points are only referenced indirectly by _multiple_ rules &ndash; a simple forward/backward solver thus can't deduce the entire set. So, to my great disappointment, this entire puzzle turned out to be just another disguised linear system of equations, and one with more variables than equations to boot. Hence, my first approach was to use the Z3 solver library which already proved useful for similar puzzles in the past. I don't count that as a truly satisfactory solution though, so I revisited the problem several days later and finally rolled my own Gaussian Elimination code.
 
 * Part 1, Python: 353 bytes, <100 ms
-* Part 2, Python (Z3): 383 bytes, ~250 ms
-* Part 2, Python (Gaussian Elimination): 564 bytes, ~300 ms
+* Part 2, Python (Z3): 383 bytes, ~500 ms
+* Part 2, Python (Gaussian Elimination): 564 bytes, ~700 ms
