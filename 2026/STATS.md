@@ -29,6 +29,9 @@
 |  239 bytes | █▌    | <100 ms | ▏     | [Day 06](06), Part 1, Python
 |  608 bytes | ███▌  | <100 ms | ▏     | [Day 06](06), Part 2, Python (line sweep)
 |  589 bytes | ███▍  | <100 ms | ▏     | [Day 06](06), Part 2, Python (two corners)
+|  353 bytes | ██▏   | <100 ms | ▏     | [Day 07](07), Part 1, Python
+|  383 bytes | ██▎   | ~250 ms | █▎    | [Day 07](07), Part 2, Python (Z3)
+|  564 bytes | ███▎  | ~300 ms | █▌    | [Day 07](07), Part 2, Python (Gaussian Elimination)
 |  134 bytes | ▉     | <100 ms | ▏     | [Day 08](08), Part 1, Python
 |  210 bytes | █▎    | <100 ms | ▏     | [Day 08](08), Part 2, Python (tail recursion)
 |  193 bytes | █▎    | <100 ms | ▏     | [Day 08](08), Part 2, Python (iteration)
@@ -51,10 +54,13 @@
 |  603 bytes | ███▌  | [Day 10](10), Part 2, Python
 |  589 bytes | ███▍  | [Day 06](06), Part 2, Python (two corners)
 |  581 bytes | ███▍  | [Day 11](11), Part 2, Python
+|  564 bytes | ███▎  | [Day 07](07), Part 2, Python (Gaussian Elimination)
 |  537 bytes | ███▏  | [Day 05](05), Parts 1+2, Python
 |  526 bytes | ███▏  | [Day 09](09), Part 1, Python
 |  480 bytes | ██▉   | [Day 05](05), Part 2, Python
 |  463 bytes | ██▊   | [Day 05](05), Part 1, Python
+|  383 bytes | ██▎   | [Day 07](07), Part 2, Python (Z3)
+|  353 bytes | ██▏   | [Day 07](07), Part 1, Python
 |  314 bytes | █▉    | [Day 10](10), Part 1, Python
 |  239 bytes | █▌    | [Day 06](06), Part 1, Python
 |  210 bytes | █▎    | [Day 08](08), Part 2, Python (tail recursion)
@@ -85,7 +91,9 @@
 |  ~1.5 s | ███▌  | [Day 12](12), Part 1, Python
 | ~500 ms | ██▏   | [Day 03](03), Part 2, Python (set of complex numbers)
 | ~350 ms | █▊    | [Day 11](11), Part 2, Python
+| ~300 ms | █▌    | [Day 07](07), Part 2, Python (Gaussian Elimination)
 | ~250 ms | █▎    | [Day 03](03), Part 1, Python (set of complex numbers)
+| ~250 ms | █▎    | [Day 07](07), Part 2, Python (Z3)
 | ~250 ms | █▎    | [Day 09](09), Part 1, Python
 | ~250 ms | █▎    | [Day 09](09), Part 2, Python
 | <100 ms | ▏     | [Day 01](01), Part 1, Python (`collections.Counter`)
@@ -104,6 +112,7 @@
 | <100 ms | ▏     | [Day 06](06), Part 1, Python
 | <100 ms | ▏     | [Day 06](06), Part 2, Python (line sweep)
 | <100 ms | ▏     | [Day 06](06), Part 2, Python (two corners)
+| <100 ms | ▏     | [Day 07](07), Part 1, Python
 | <100 ms | ▏     | [Day 08](08), Part 1, Python
 | <100 ms | ▏     | [Day 08](08), Part 2, Python (tail recursion)
 | <100 ms | ▏     | [Day 08](08), Part 2, Python (iteration)
