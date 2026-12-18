@@ -22,6 +22,7 @@ BreakMenu = [
     ("C",   "[c]continue",   ":nop"),
     ("QEX", "[q]uit",        ":quit"),
     ("RN",  "[r]eset",       ":reset"),
+    ("P",   "[p]ipe",        ":pipe"),
     ("G",   "[g]olfchecker", "python PROGDIR/golfchecker.py FILE"),
 ]
 
@@ -38,7 +39,6 @@ class Runner:
         self.output = []
         self.steps = []
         self._set_current_file(initial_file)
-        results = []
 
     def _set_current_file(self, filename: str):
         self.current_file = filename
@@ -52,7 +52,7 @@ class Runner:
             .replace('PROGDIR', os.path.dirname(sys.argv[0]))
         for arg in command.split()]
 
-    def process(self, run_args: list[str], expect_results: list[set[str]] = []):
+    def process(self, run_args: list[str], expect_results: list[set[str]] = [], redirect: str|None = None):
         # get file information
         try:
             self.step = "stat"
@@ -73,19 +73,19 @@ class Runner:
             self.step = step
             is_run_step = step.lower().startswith("run")
             if is_run_step: command.extend(run_args)
-            self.run(command, is_run_step * len(expect_results))
+            self.run(command, is_run_step * len(expect_results), redirect=(is_run_step and redirect))
             if not is_run_step:
                 self.runtime = 0  # record time for final run step only
             if self.code:
                 break  # command failed
 
         # verify results
-        if (self.step == "run") and not(self.code) and expect_results:
+        if (self.step == "run") and not(redirect) and not(self.code) and expect_results:
             self.step = "verify"
             self.code = sum(not(res in exp) for res, exp in zip(self.output + ["?!"] * len(expect_results), expect_results))
         return self
 
-    def run(self, command: str|list[str], capture_lines: int = 0, status: bool = False):
+    def run(self, command: str|list[str], capture_lines: int = 0, status: bool = False, redirect: str|None = None):
         self.output = []
         if isinstance(command, str):
             command = self._resolve_command(command)
@@ -94,7 +94,9 @@ class Runner:
         print(f"\x1b[1;2m[{time_str}] {self.step}: \x1b[0;2m{command_str}\x1b[0m")
         t0 = time.time()
         try:
-            if capture_lines:
+            if redirect:
+                proc = subprocess.Popen(command, stdout=open(redirect, 'wb'))
+            elif capture_lines:
                 proc = subprocess.Popen(command, stdout=subprocess.PIPE)
                 try:
                     for line in proc.stdout:
@@ -120,6 +122,8 @@ class Runner:
             self.step += " exec"
             self.code = e.errno
         self.runtime = time.time() - t0
+        if redirect:
+            print("output redirected to", redirect)
         if status:
             if self.code: print(f"\x1b[1;31mFAILED\x1b[22m (code {self.code})\x1b[0m")
             else:         print(f"\x1b[1;2mdone\x1b[22m in {self.runtime*1000:.1f} ms\x1b[0m")
@@ -168,11 +172,14 @@ if __name__ == "__main__":
     working = None
     dt = args.wait * 0.001
     do_run = True
+    pipe = False
 
     while True:
         if do_run:
             # run and evaluate it
-            current = Runner(args.program).process(args.args, results)
+            pipe = os.path.splitext(args.program)[0] + ".output.log" if pipe else None
+            current = Runner(args.program).process(args.args, results, redirect=pipe)
+            pipe = False
 
             if current.code:
                 background = 45 if (current.step == "verify") else 41
@@ -198,8 +205,8 @@ if __name__ == "__main__":
 
         # wait for changes
         try:
-            time.sleep(dt)
             while True:
+                time.sleep(dt)
                 try:
                     mtime, size = os.path.getmtime(args.program), os.path.getsize(args.program)
                 except EnvironmentError:
@@ -225,6 +232,7 @@ if __name__ == "__main__":
                 name, cmd = get_break_cmd(i or "Q")
             if   cmd == ":nop":   pass
             elif cmd == ":quit":  break
+            elif cmd == ":pipe":  pipe = True
             elif cmd == ':reset': working = None
             else:
                 Runner(args.program, name.replace('[', '').replace(']', '').lower()).run(cmd, status=True)
