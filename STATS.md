@@ -633,7 +633,7 @@
 |  134 bytes | ▊     | <100 ms | ▏     | [2026, Day 08](2026/08), Part 1, Python
 |  210 bytes | █     | <100 ms | ▏     | [2026, Day 08](2026/08), Part 2, Python (tail recursion)
 |  193 bytes | █     | <100 ms | ▏     | [2026, Day 08](2026/08), Part 2, Python (iteration)
-|  526 bytes | ██▍   | ~350 ms | ▋     | [2026, Day 09](2026/09), Part 1, Python
+|  510 bytes | ██▍   | ~350 ms | ▋     | [2026, Day 09](2026/09), Part 1, Python
 |  868 bytes | ███▉  | ~400 ms | ▋     | [2026, Day 09](2026/09), Part 2, Python
 |  314 bytes | █▌    | <100 ms | ▏     | [2026, Day 10](2026/10), Part 1, Python
 |  603 bytes | ██▊   |    ~4 s | █▌    | [2026, Day 10](2026/10), Part 2, Python
@@ -707,7 +707,6 @@
 |  530 bytes | ██▍   | [2015, Day 22](2015/22), Part 1, Python
 |  529 bytes | ██▍   | [2023, Day 10](2023/10), Part 2, Python (flood fill)
 |  528 bytes | ██▍   | [2020, Day 16](2020/16), Part 2, Python
-|  526 bytes | ██▍   | [2026, Day 09](2026/09), Part 1, Python
 |  525 bytes | ██▍   | [2023, Day 19](2023/19), Part 2, Python
 |  519 bytes | ██▍   | [2019, Day 19](2019/19), Part 2, Python (edge walking)
 |  519 bytes | ██▍   | [2022, Day 20](2022/20), Parts 1+2, C (order table)
@@ -716,6 +715,7 @@
 |  511 bytes | ██▍   | [2022, Day 19](2022/19), Part 2, Python
 |  510 bytes | ██▍   | [2022, Day 19](2022/19), Part 1, Python
 |  510 bytes | ██▍   | [2024, Day 21](2024/21), Part 2, Python
+|  510 bytes | ██▍   | [2026, Day 09](2026/09), Part 1, Python
 |  507 bytes | ██▍   | [2022, Day 16](2022/16), Part 2, Python (BFS+DFS)
 |  504 bytes | ██▎   | [2020, Day 19](2020/19), Part 2, Python
 |  503 bytes | ██▎   | [2023, Day 23](2023/23), Part 2, Python (graph DFS using bitfields)

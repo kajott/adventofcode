@@ -35,7 +35,7 @@
 |  134 bytes | ▉     | <100 ms | ▏     | [Day 08](08), Part 1, Python
 |  210 bytes | █▎    | <100 ms | ▏     | [Day 08](08), Part 2, Python (tail recursion)
 |  193 bytes | █▎    | <100 ms | ▏     | [Day 08](08), Part 2, Python (iteration)
-|  526 bytes | ███▏  | ~350 ms | █▌    | [Day 09](09), Part 1, Python
+|  510 bytes | ███   | ~350 ms | █▌    | [Day 09](09), Part 1, Python
 |  868 bytes | █████ | ~400 ms | █▋    | [Day 09](09), Part 2, Python
 |  314 bytes | █▉    | <100 ms | ▏     | [Day 10](10), Part 1, Python
 |  603 bytes | ███▌  |    ~4 s | ████▎ | [Day 10](10), Part 2, Python
@@ -56,7 +56,7 @@
 |  581 bytes | ███▍  | [Day 11](11), Part 2, Python
 |  564 bytes | ███▎  | [Day 07](07), Part 2, Python (Gaussian Elimination)
 |  537 bytes | ███▏  | [Day 05](05), Parts 1+2, Python
-|  526 bytes | ███▏  | [Day 09](09), Part 1, Python
+|  510 bytes | ███   | [Day 09](09), Part 1, Python
 |  480 bytes | ██▉   | [Day 05](05), Part 2, Python
 |  463 bytes | ██▊   | [Day 05](05), Part 1, Python
 |  383 bytes | ██▎   | [Day 07](07), Part 2, Python (Z3)
