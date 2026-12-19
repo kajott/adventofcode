@@ -38,7 +38,7 @@
 |  510 bytes | ███   | ~350 ms | █▌    | [Day 09](09), Part 1, Python
 |  868 bytes | █████ | ~400 ms | █▋    | [Day 09](09), Part 2, Python
 |  314 bytes | █▉    | <100 ms | ▏     | [Day 10](10), Part 1, Python
-|  603 bytes | ███▌  |    ~4 s | ████▎ | [Day 10](10), Part 2, Python
+|  579 bytes | ███▍  |    ~4 s | ████▎ | [Day 10](10), Part 2, Python
 |  149 bytes | █     | <100 ms | ▏     | [Day 11](11), Part 1, Python
 |  581 bytes | ███▍  |    ~1 s | ██▊   | [Day 11](11), Part 2, Python
 |  838 bytes | ████▉ |  ~3.5 s | ████▏ | [Day 12](12), Part 1, Python
@@ -51,9 +51,9 @@
 |  868 bytes | █████ | [Day 09](09), Part 2, Python
 |  838 bytes | ████▉ | [Day 12](12), Part 1, Python
 |  608 bytes | ███▌  | [Day 06](06), Part 2, Python (line sweep)
-|  603 bytes | ███▌  | [Day 10](10), Part 2, Python
 |  589 bytes | ███▍  | [Day 06](06), Part 2, Python (two corners)
 |  581 bytes | ███▍  | [Day 11](11), Part 2, Python
+|  579 bytes | ███▍  | [Day 10](10), Part 2, Python
 |  564 bytes | ███▎  | [Day 07](07), Part 2, Python (Gaussian Elimination)
 |  537 bytes | ███▏  | [Day 05](05), Parts 1+2, Python
 |  510 bytes | ███   | [Day 09](09), Part 1, Python

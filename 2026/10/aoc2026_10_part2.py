@@ -8,7 +8,7 @@ for s in open("input.txt").read().split("\n\n"):
  while q:
   D|={p:t for p in q};t+=1
   q={(x+u,y+v)for x,y in q for u,v in X}&M-{*D}
- q,b=[(max(D[p]for p in R),0,T(R))],{T(R):0}
+ q,b=[(0,0,T(R))],{}
  while q:
   s,t,r=heappop(q);t+=1
   if r==S:P*=t-1;break

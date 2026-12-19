@@ -14,4 +14,4 @@ Since all of the mazes are nicely segregated into separate sub-mazes with a star
 This approach doesn't fly for part 2, as the problem space justs explodes. The only sane way to get through this unscathed seems to be a proper A* search with a precisely set up heuristic function.
 
 * Part 1, Python: 314 bytes, <100 ms
-* Part 2, Python: 603 bytes, ~4 s
+* Part 2, Python: 579 bytes, ~4 s

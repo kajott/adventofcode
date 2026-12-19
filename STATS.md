@@ -636,7 +636,7 @@
 |  510 bytes | ██▍   | ~350 ms | ▋     | [2026, Day 09](2026/09), Part 1, Python
 |  868 bytes | ███▉  | ~400 ms | ▋     | [2026, Day 09](2026/09), Part 2, Python
 |  314 bytes | █▌    | <100 ms | ▏     | [2026, Day 10](2026/10), Part 1, Python
-|  603 bytes | ██▊   |    ~4 s | █▌    | [2026, Day 10](2026/10), Part 2, Python
+|  579 bytes | ██▋   |    ~4 s | █▌    | [2026, Day 10](2026/10), Part 2, Python
 |  149 bytes | ▊     | <100 ms | ▏     | [2026, Day 11](2026/11), Part 1, Python
 |  581 bytes | ██▋   |    ~1 s | █     | [2026, Day 11](2026/11), Part 2, Python
 |  838 bytes | ███▊  |  ~3.5 s | █▌    | [2026, Day 12](2026/12), Part 1, Python
@@ -682,12 +682,12 @@
 |  610 bytes | ██▊   | [2021, Day 19](2021/19), Part 2, Python
 |  608 bytes | ██▊   | [2026, Day 06](2026/06), Part 2, Python (line sweep)
 |  603 bytes | ██▊   | [2019, Day 07](2019/07), Part 2, Python
-|  603 bytes | ██▊   | [2026, Day 10](2026/10), Part 2, Python
 |  601 bytes | ██▊   | [2018, Day 22](2018/22), Part 2, Python (optimized)
 |  601 bytes | ██▊   | [2023, Day 24](2023/24), Part 2, Python (single hailstone triple)
 |  589 bytes | ██▋   | [2026, Day 06](2026/06), Part 2, Python (two corners)
 |  586 bytes | ██▋   | [2017, Day 14](2017/14), Part 2, Python
 |  581 bytes | ██▋   | [2026, Day 11](2026/11), Part 2, Python
+|  579 bytes | ██▋   | [2026, Day 10](2026/10), Part 2, Python
 |  575 bytes | ██▋   | [2019, Day 10](2019/10), Part 2, Python
 |  569 bytes | ██▋   | [2018, Day 13](2018/13), Part 2, Python
 |  564 bytes | ██▌   | [2026, Day 07](2026/07), Part 2, Python (Gaussian Elimination)
