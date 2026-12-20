@@ -88,7 +88,7 @@ fn main() {
             let state = heap.pop().expect("search queue emptied before targets were reached");
 
             // targets reached? if yet, stop here
-            if targets.iter().enumerate().all(|(i, p)| state.positions[i] == *p) {
+            if targets == state.positions {
                 result2 *= state.dist;
                 break;
             }
